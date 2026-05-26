@@ -629,12 +629,25 @@ em, .display em {
   border-top: 1px solid var(--local-line);
 }
 .frag {
+  position: relative;
   padding: 40px 0;
   border-bottom: 1px solid var(--local-line);
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 48px;
   align-items: start;
+}
+.frag__badge {
+  position: absolute;
+  top: 40px;
+  right: 0;
+  padding: 4px 10px;
+  font-size: 9px;
+  letter-spacing: 0.22em;
+  color: var(--local-accent);
+  border: 1px solid var(--local-accent);
+  border-radius: 999px;
+  white-space: nowrap;
 }
 .frag__sku { color: var(--local-accent); margin-bottom: 12px; display: inline-block; }
 .frag__name {
