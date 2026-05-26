@@ -458,15 +458,24 @@
       pop-up, and a single quiet message the day we open online shipping.
     </p>
 
-    <form class="reserve-form" onsubmit="event.preventDefault(); this.querySelector('.reserve-form__msg').classList.add('is-on');">
+    <form class="reserve-form"
+          action="https://parallaxparfums.us9.list-manage.com/subscribe/post?u=031c8045b0434f3e785985734&amp;id=23b14f7ca9&amp;f_id=00e2ebe3f0"
+          method="post" target="mc-iframe"
+          onsubmit="this.querySelector('.reserve-form__msg').classList.add('is-on'); setTimeout(() =&gt; this.reset(), 50);">
       <label class="visually-hidden" for="email">Email address</label>
-      <input type="email" id="email" name="email" placeholder="your@email.com" required />
+      <input type="email" id="email" name="EMAIL" placeholder="your@email.com" required />
+      <!-- Mailchimp honeypot: real users don't fill this; bot submissions get rejected -->
+      <div aria-hidden="true" style="position: absolute; left: -5000px;">
+        <input type="text" name="b_031c8045b0434f3e785985734_23b14f7ca9" tabindex="-1" value="" autocomplete="off" />
+      </div>
       <button type="submit">
         <span>Subscribe</span>
         <span aria-hidden="true">→</span>
       </button>
       <p class="reserve-form__msg mono">Thank you. You&apos;re on the list.</p>
     </form>
+    <!-- Hidden target for the Mailchimp POST so the page never navigates -->
+    <iframe name="mc-iframe" title="Subscription target" tabindex="-1" aria-hidden="true" style="display:none"></iframe>
   </div>
 </section>
 
