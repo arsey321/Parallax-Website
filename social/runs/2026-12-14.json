@@ -84,7 +84,16 @@
       "status": "todo"
     },
     "wed": {
-      "status": "todo"
+      "status": "done",
+      "what": "Santal reel v1, rebuilt from approved MiniMax gens rGAbQblHrqhfBqkx2bEZ (0.3+3.5s) and f525fy2cqs9jh192NJwk (1.25+3.5s), label-locked (shift 0px), card p6-santal-pair-v4-05.jpg",
+      "files": [
+        "social/2026-12/reel-santal-eclipse-solstice-v1.mp4",
+        "social/2026-12/story-wed-santal-reel.jpg"
+      ],
+      "feed_draft": "6b178ee1633bd0885bb3d9d5",
+      "story_draft": "6b178ee3ca111b1e8730787f",
+      "credits": 0,
+      "qa": "labels read letter by letter at start/mid/end of both shots; safe zones same as approved v1"
     },
     "thu": {
       "status": "todo"
