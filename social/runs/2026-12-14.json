@@ -12,7 +12,7 @@
     "osmanthus_dec13_caption": "molecule sentence removed 2026-12-07"
   },
   "pending_decisions": [
-    "Gift guide yes/no. If yes: Tue gift guide, Fri skin test, Sat storage tips. If no: Tue skin test, Fri storage tips, Sat empty."
+    "Gift guide yes/no (asked 2026-12-07). If yes: Tue gift guide, Fri skin test, Sat storage tips. If no answer by the run: default = no gift guide: Tue skin test, Fri storage tips, Sat empty."
   ],
   "plan": [
     {
@@ -22,7 +22,7 @@
     },
     {
       "unit": "tue",
-      "what": "How to test a perfume on skin (or gift guide, pending)",
+      "what": "How to test a perfume on skin (generic; or gift guide if approved)",
       "when": "2026-12-15T18:30:00-08:00"
     },
     {
@@ -37,17 +37,17 @@
     },
     {
       "unit": "fri",
-      "what": "How to store perfume (or skin test if gift guide moves to Tue)",
+      "what": "How to store perfume (generic; or skin test if gift guide moves to Tue)",
       "when": "2026-12-18T18:30:00-08:00"
     },
     {
       "unit": "sat",
-      "what": "Empty unless gift guide is approved (then storage tips)",
+      "what": "Empty (market posts on hold) unless gift guide approved, then storage tips",
       "when": "2026-12-19T10:00:00-08:00"
     },
     {
       "unit": "sun",
-      "what": "Material study 02: sandalwood (generic)",
+      "what": "Material study 02: sandalwood, generic like osmanthus (smell, origin, why scarce, natural chemistry); never say how we build ours or that we use molecules; reveal Eclipse + Solstice hearts as 'our take'",
       "when": "2026-12-20T18:00:00-08:00"
     }
   ],
@@ -119,7 +119,20 @@
       "qa": "labels read letter by letter at start/mid/end of both shots; safe zones same as approved v1"
     },
     "thu": {
-      "status": "todo"
+      "status": "done",
+      "canva_design": "DAHdHSFgWuc (copy of DAHdAeH8PwE)",
+      "files": [
+        "social/2026-12/p10-day-night-v1-01.jpg",
+        "social/2026-12/p10-day-night-v1-02.jpg",
+        "social/2026-12/p10-day-night-v1-03.jpg",
+        "social/2026-12/p10-day-night-v1-04.jpg",
+        "social/2026-12/p10-day-night-v1-05.jpg",
+        "social/2026-12/story-thu-day-night.jpg"
+      ],
+      "feed_draft": "6b179178ca111b1e873215c9",
+      "story_draft": "6b1791798f7a00e624f85f94",
+      "credits": 0,
+      "qa": "no scent names or ingredient props; lavender/vessel photo on cover replaced with plain paper; phone sizes ok"
     },
     "fri": {
       "status": "todo"
@@ -140,7 +153,14 @@
         "mon",
         "wed",
         "thu"
-      ]
+      ],
+      "ended": "2026-12-07T21:12:00-08:00",
+      "units_done": [
+        "mon",
+        "wed",
+        "thu"
+      ],
+      "stopped_because": "per-run cap (4 units: reel counts as 2)"
     }
   ],
   "report_sent": false
