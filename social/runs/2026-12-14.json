@@ -9,11 +9,10 @@
     "santal_reel_slot": "Wed 2026-12-16 18:30 PT",
     "osmanthus_renders": "9:16 heroes (Lacquer, Teahouse) + 4:5 generated diptych cover",
     "market_lines_in_existing_posts": "leave as is",
-    "osmanthus_dec13_caption": "molecule sentence removed 2026-12-07"
+    "osmanthus_dec13_caption": "molecule sentence removed 2026-12-07",
+    "gift_guide": "no (Arsey, 2026-12-07 21:44 PT)"
   },
-  "pending_decisions": [
-    "Gift guide yes/no (asked 2026-12-07). If yes: Tue gift guide, Fri skin test, Sat storage tips. If no answer by the run: default = no gift guide: Tue skin test, Fri storage tips, Sat empty."
-  ],
+  "pending_decisions": [],
   "plan": [
     {
       "unit": "mon",
@@ -22,7 +21,7 @@
     },
     {
       "unit": "tue",
-      "what": "How to test a perfume on skin (generic; or gift guide if approved)",
+      "what": "How to test a perfume on skin (generic, no scent named; CTA follow; no market line)",
       "when": "2026-12-15T18:30:00-08:00"
     },
     {
@@ -37,12 +36,12 @@
     },
     {
       "unit": "fri",
-      "what": "How to store perfume (generic; or skin test if gift guide moves to Tue)",
+      "what": "How to store perfume (generic; heat, light, humidity, cap on; no longevity promises; CTA follow)",
       "when": "2026-12-18T18:30:00-08:00"
     },
     {
       "unit": "sat",
-      "what": "Empty (market posts on hold) unless gift guide approved, then storage tips",
+      "what": "No post (market posts on hold)",
       "when": "2026-12-19T10:00:00-08:00"
     },
     {
@@ -138,7 +137,8 @@
       "status": "todo"
     },
     "sat": {
-      "status": "todo"
+      "status": "skipped",
+      "why": "market post on hold; gift guide declined"
     },
     "sun": {
       "status": "todo"
