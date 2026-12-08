@@ -1,0 +1,341 @@
+/* =============================================================
+   PARALLAX PARFUMS · field guide page
+   Layered on top of styles.css. Same tokens, page-specific layout.
+   ============================================================= */
+
+.guide-page main { background: var(--bg); }
+
+/* ---------- Hero ---------- */
+.guide-hero {
+  padding: 200px 48px 120px;
+  border-bottom: 1px solid var(--line);
+}
+.guide-hero__inner { max-width: 1120px; margin: 0 auto; }
+.guide-hero__title {
+  font-size: clamp(56px, 8vw, 120px);
+  font-weight: 300;
+  line-height: 1.0;
+  margin: 8px 0 32px;
+}
+.guide-hero__title em { color: var(--accent); }
+.guide-hero__lede {
+  max-width: 560px;
+  font-size: 18px;
+  line-height: 1.6;
+  color: var(--ink-soft);
+  margin-bottom: 64px;
+}
+.guide-index {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  border-top: 1px solid var(--line);
+}
+.guide-index li { border-bottom: 1px solid var(--line); }
+.guide-index a {
+  display: flex; align-items: baseline; gap: 16px;
+  padding: 20px 16px 20px 0;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 21px; font-style: italic;
+  transition: color 300ms;
+}
+.guide-index a .mono { font-style: normal; font-size: 10px; color: var(--accent); }
+@media (hover: hover) { .guide-index a:hover { color: var(--accent); } }
+
+/* ---------- Section shell ---------- */
+.guide {
+  padding: 140px 48px;
+  border-bottom: 1px solid var(--line);
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr);
+  gap: 96px;
+  max-width: 1376px;
+  margin: 0 auto;
+  align-items: start;
+}
+.guide__head { position: sticky; top: 120px; }
+.guide__title {
+  font-size: clamp(44px, 5vw, 80px);
+  font-weight: 300;
+  line-height: 1.02;
+  margin: 8px 0 24px;
+}
+.guide__title em { color: var(--accent); }
+.guide__sub {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 21px; font-style: italic;
+  color: var(--ink-soft);
+  line-height: 1.45;
+  max-width: 420px;
+}
+.guide__body { max-width: 680px; }
+.guide__body > p,
+.guide__pair p,
+.layers p, .steps p, .store p, .duo p {
+  font-size: 17px;
+  line-height: 1.7;
+  color: var(--ink-soft);
+}
+.guide__body > p { margin-bottom: 24px; }
+.guide__lead {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(32px, 3.4vw, 48px) !important;
+  line-height: 1.1 !important;
+  color: var(--ink) !important;
+  margin-bottom: 16px !important;
+}
+.guide__h3 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 26px; font-weight: 400;
+  line-height: 1.2;
+  margin-bottom: 10px;
+}
+.guide__pair {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 48px;
+  margin: 56px 0;
+}
+.guide__kicker {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 26px !important; font-style: italic;
+  color: var(--accent) !important;
+  line-height: 1.35 !important;
+  padding-top: 32px;
+  border-top: 1px solid var(--line);
+  margin-top: 16px;
+}
+
+/* ---------- Concentration ranges ---------- */
+.ranges { margin: 48px 0 0; }
+.ranges__axis {
+  position: relative;
+  height: 20px;
+  margin-left: 42%;
+  font-size: 10px;
+  color: var(--ink-soft);
+}
+.ranges__axis span { position: absolute; transform: translateX(-50%); }
+.ranges__axis span:first-child { transform: none; }
+.ranges__axis span:last-child { transform: translateX(-100%); }
+.ranges__row {
+  display: grid; grid-template-columns: 42% 1fr;
+  align-items: center;
+  padding: 16px 0;
+  border-bottom: 1px solid var(--line);
+}
+.ranges__label { font-size: 15px; padding-right: 16px; }
+.ranges__label em {
+  display: block;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 15px;
+  color: var(--ink-soft);
+}
+.ranges__track {
+  position: relative; height: 10px;
+  background:
+    linear-gradient(to right, var(--line) 1px, transparent 1px) 0 0 / 33.333% 100%,
+    linear-gradient(to left, var(--line) 1px, transparent 1px) 0 0 / 100% 100% no-repeat;
+}
+.ranges__bar {
+  position: absolute; top: 2px; height: 6px;
+  background: var(--accent-2);
+}
+.ranges__row--ours .ranges__label { color: var(--ink); font-weight: 500; }
+.ranges__row--ours .ranges__bar { background: var(--accent); top: 0; height: 10px; }
+.ranges__cap {
+  margin-top: 16px;
+  font-size: 13px;
+  color: var(--ink-soft);
+}
+
+/* ---------- Top / heart / base ---------- */
+.layers { list-style: none; margin-bottom: 48px; }
+.layers__row {
+  display: grid; grid-template-columns: 96px 1fr; gap: 24px;
+  padding: 28px 24px;
+  border-left: 4px solid var(--line);
+}
+.layers__row--top   { background: color-mix(in srgb, var(--ink) 3%, transparent); }
+.layers__row--heart { background: color-mix(in srgb, var(--ink) 7%, transparent); }
+.layers__row--base  { background: color-mix(in srgb, var(--ink) 12%, transparent); border-left-color: var(--accent); }
+.layers__tag { color: var(--accent); font-size: 10px; padding-top: 8px; }
+
+.example {
+  border: 1px solid var(--line);
+  padding: 8px 24px 12px;
+  margin-bottom: 40px;
+}
+.example__head {
+  font-size: 10px; color: var(--accent);
+  padding: 14px 0;
+  border-bottom: 1px solid var(--line);
+}
+.example__head a { border-bottom: 1px solid currentColor; }
+.example__row {
+  display: grid; grid-template-columns: 96px 1fr; gap: 16px;
+  padding: 12px 0;
+  border-bottom: 1px dashed var(--line);
+  align-items: baseline;
+}
+.example__row:last-child { border-bottom: 0; }
+.example__row .mono { font-size: 10px; color: var(--accent); }
+.example__row span:last-child {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 19px; font-style: italic;
+}
+
+/* ---------- Day / night ---------- */
+.guide--split {
+  display: block;
+  max-width: none;
+  padding-left: 0; padding-right: 0;
+}
+.guide__head--center {
+  position: static;
+  text-align: center;
+  max-width: 720px;
+  margin: 0 auto 72px;
+  padding: 0 48px;
+}
+.guide__head--center .eyebrow { display: inline-block; }
+.guide__head--center .guide__sub { margin: 0 auto; }
+.duo {
+  display: grid; grid-template-columns: 1fr 1fr;
+  max-width: 1280px; margin: 0 auto;
+  border: 1px solid var(--line);
+}
+.duo__half {
+  display: grid; grid-template-columns: 200px 1fr; gap: 40px;
+  align-items: center;
+  padding: 64px 56px;
+}
+.duo__half img { width: 100%; height: auto; }
+.duo__half--umbra { background: #0d0a08; color: #ede4d2; }
+.duo__half--umbra p { color: #a89881; }
+.duo__half--umbra .duo__num { color: #d18b4a; }
+.duo__half--lucent { background: #f4f1ea; color: #1a1814; }
+.duo__half--lucent p { color: #50483a; }
+.duo__half--lucent .duo__num { color: #6e6757; }
+.duo__num { font-size: 10px; margin-bottom: 12px; }
+.duo__title {
+  font-size: clamp(40px, 4vw, 60px);
+  font-weight: 300;
+  line-height: 1.02;
+  margin-bottom: 20px;
+}
+.reach {
+  max-width: 720px;
+  margin: 80px auto 0;
+  padding: 0 48px;
+  text-align: center;
+}
+.reach__title { margin-bottom: 24px; }
+.reach__table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 40px;
+}
+.reach__table th {
+  font-size: 10px; font-weight: 400;
+  color: var(--accent);
+  padding: 12px;
+  border-bottom: 1px solid var(--accent);
+}
+.reach__table td {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 21px; font-style: italic;
+  padding: 18px 12px;
+  border-bottom: 1px solid var(--line);
+  width: 50%;
+}
+.reach__table td:first-child { border-right: 1px solid var(--line); }
+.reach__kicker { border-top: 0 !important; padding-top: 0 !important; }
+
+/* ---------- Testing / storing ---------- */
+.steps { list-style: none; counter-reset: step; }
+.steps li {
+  counter-increment: step;
+  display: grid; grid-template-columns: 72px 1fr;
+  padding: 28px 0;
+  border-bottom: 1px solid var(--line);
+}
+.steps li:first-child { border-top: 1px solid var(--line); }
+.steps li::before {
+  content: counter(step, decimal-leading-zero);
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 11px; letter-spacing: 0.18em;
+  color: var(--accent);
+  padding-top: 10px;
+}
+.steps li > * { grid-column: 2; }
+
+.store { list-style: none; }
+.store li {
+  display: grid; grid-template-columns: 120px 1fr; gap: 16px;
+  padding: 28px 0;
+  border-bottom: 1px solid var(--line);
+}
+.store li:first-child { border-top: 1px solid var(--line); }
+.store__tag { font-size: 10px; color: var(--accent); padding-top: 10px; }
+
+/* ---------- Material study ---------- */
+.specimen {
+  display: grid; grid-template-columns: repeat(3, 1fr);
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  margin-bottom: 48px;
+}
+.specimen div { padding: 18px 16px 18px 0; }
+.specimen div + div { border-left: 1px solid var(--line); padding-left: 16px; }
+.specimen dt { font-size: 10px; color: var(--accent); margin-bottom: 6px; }
+.specimen dd {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 20px;
+}
+.take {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 40px;
+  align-items: end;
+  margin: 24px 0 0;
+  padding-top: 48px;
+  border-top: 1px solid var(--line);
+}
+.take img { width: 100%; height: auto; border: 1px solid var(--line); }
+.take__head { font-size: 10px; color: var(--accent); margin-bottom: 20px; }
+.take__name {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 26px; font-style: italic;
+  margin-top: 16px;
+}
+.take__name a { border-bottom: 1px solid var(--line); }
+.take__name .mono { font-style: normal; font-size: 9px; color: var(--accent); margin-left: 8px; }
+.take__notes { font-size: 15px; color: var(--ink-soft); }
+
+.ai-credit {
+  font-size: 9px; letter-spacing: 0.16em;
+  color: var(--ink-soft);
+  margin-top: 24px;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 1000px) {
+  .guide-hero { padding: 140px 24px 80px; }
+  .guide-index { grid-template-columns: 1fr; }
+  .guide {
+    grid-template-columns: 1fr; gap: 40px;
+    padding: 96px 24px;
+  }
+  .guide__head { position: static; }
+  .guide--split { padding: 96px 0; }
+  .guide__head--center { padding: 0 24px; margin-bottom: 48px; }
+  .duo { grid-template-columns: 1fr; border-left: 0; border-right: 0; }
+  .duo__half { grid-template-columns: 110px 1fr; gap: 24px; padding: 40px 24px; }
+  .reach { padding: 0 24px; margin-top: 56px; }
+  .guide__pair { grid-template-columns: 1fr; gap: 32px; margin: 40px 0; }
+  .ranges__row, .ranges__axis { grid-template-columns: 1fr; margin-left: 0; }
+  .ranges__row { gap: 10px; }
+  .ranges__axis { display: none; }
+  .take { grid-template-columns: 1fr; gap: 24px; }
+  .specimen { grid-template-columns: 1fr; }
+  .specimen div + div { border-left: 0; border-top: 1px solid var(--line); padding-left: 0; }
+  .layers__row { grid-template-columns: 1fr; gap: 8px; padding: 24px 20px; }
+  .store li { grid-template-columns: 1fr; gap: 6px; }
+}

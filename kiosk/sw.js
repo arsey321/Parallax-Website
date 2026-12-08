@@ -1,6 +1,6 @@
 // Parallax kiosk service worker — caches the app so it runs fully
 // offline after the first online visit. Bump CACHE on each release.
-const CACHE = 'parallax-kiosk-v2';
+const CACHE = 'parallax-kiosk-v3';
 
 self.addEventListener('install', (event) => {
   self.skipWaiting();

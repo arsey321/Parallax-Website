@@ -109,6 +109,37 @@
     updateParallax();
   }
 
+  /* ---------- Reserve plate follows the card in view ----------
+     Wide screens only (the plate is sticky there). Cards with a
+     data-photo show that scent's portrait; the rest show the drawn
+     flacon. */
+  const wide = window.matchMedia('(min-width: 1001px)');
+  if ('IntersectionObserver' in window) {
+    document.querySelectorAll('.reserve').forEach((reserve) => {
+      const stage = reserve.querySelector('.plate-stage');
+      if (!stage) return;
+      const photos = Array.from(stage.querySelectorAll('.plate-photo'));
+      const show = (slug) => {
+        let hit = false;
+        photos.forEach((img) => {
+          const on = !!slug && img.dataset.for === slug;
+          img.classList.toggle('is-on', on);
+          hit = hit || on;
+        });
+        stage.classList.toggle('has-photo', hit);
+      };
+      const plateIO = new IntersectionObserver((entries) => {
+        if (!wide.matches) return;
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) show(entry.target.dataset.photo || '');
+        });
+      }, { rootMargin: '-45% 0px -45% 0px', threshold: 0 });
+      reserve.querySelectorAll('.frag').forEach((el) => plateIO.observe(el));
+      const reset = () => { if (!wide.matches) show(''); };
+      if (wide.addEventListener) wide.addEventListener('change', reset);
+    });
+  }
+
   /* ---------- Reveal-on-scroll for frag cards & events ---------- */
   if ('IntersectionObserver' in window && !prefersReduced) {
     const io = new IntersectionObserver((entries) => {
