@@ -78,7 +78,13 @@
           "elmJElJazQJahJyROoY8"
         ]
       },
-      "credits": 7968
+      "credits": 7968,
+      "picks": {
+        "lacquer": "Be5ZFzGFbI1HPzOA5A9O -> social/2026-12/osmanthus-lacquer-umbra-9x16.jpg",
+        "teahouse": "N67qtCbIj09jCBGIJsE1 -> social/2026-12/osmanthus-teahouse-lucent-9x16.jpg",
+        "diptych": "tS8MC6BIn8eyE4eP2cd3 -> social/2026-12/osmanthus-lacquer-teahouse-diptych.jpg"
+      },
+      "rejected_notes": "FdNg: faint box behind PARALLAX; Iyp, 9VR: blue-tinted A in PARALLAX"
     },
     "tue": {
       "status": "todo"
