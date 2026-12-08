@@ -1,0 +1,33 @@
+{
+  "scope": "week of 2026-12-14",
+  "status": "in_progress",
+  "plan_approved_by": "Arsey in chat, 2026-12-07 ~20:50 PT",
+  "decisions": {
+    "market_posts": "on hold (market availability not locked); no find-us posts",
+    "layering": "parked for later; not this week",
+    "material_studies": "generic like osmanthus; never say we use molecules or how we build ours",
+    "santal_reel_slot": "Wed 2026-12-16 18:30 PT",
+    "osmanthus_renders": "9:16 heroes (Lacquer, Teahouse) + 4:5 generated diptych cover",
+    "market_lines_in_existing_posts": "leave as is",
+    "osmanthus_dec13_caption": "molecule sentence removed 2026-12-07"
+  },
+  "pending_decisions": [
+    "Gift guide yes/no. If yes: Tue gift guide, Fri skin test, Sat storage tips. If no: Tue skin test, Fri storage tips, Sat empty."
+  ],
+  "plan": [
+    {"unit": "mon", "what": "Osmanthus pair intro carousel (Lacquer / Teahouse)", "when": "2026-12-14T18:30:00-08:00"},
+    {"unit": "tue", "what": "How to test a perfume on skin (or gift guide, pending)", "when": "2026-12-15T18:30:00-08:00"},
+    {"unit": "wed", "what": "Santal reel v1 (approved), counts as two units", "when": "2026-12-16T18:30:00-08:00"},
+    {"unit": "thu", "what": "One for day, one for night (brand-system, sketches)", "when": "2026-12-17T18:30:00-08:00"},
+    {"unit": "fri", "what": "How to store perfume (or skin test if gift guide moves to Tue)", "when": "2026-12-18T18:30:00-08:00"},
+    {"unit": "sat", "what": "Empty unless gift guide is approved (then storage tips)", "when": "2026-12-19T10:00:00-08:00"},
+    {"unit": "sun", "what": "Material study 02: sandalwood (generic)", "when": "2026-12-20T18:00:00-08:00"}
+  ],
+  "units": {
+    "mon": {"status": "todo"}, "tue": {"status": "todo"}, "wed": {"status": "todo"},
+    "thu": {"status": "todo"}, "fri": {"status": "todo"}, "sat": {"status": "todo"}, "sun": {"status": "todo"}
+  },
+  "credits_spent": 0,
+  "runs": [{"started": "2026-12-07T20:55:00-08:00", "by": "chat", "units_planned": ["mon", "wed", "thu"]}],
+  "report_sent": false
+}
