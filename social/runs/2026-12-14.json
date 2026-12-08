@@ -53,7 +53,7 @@
   ],
   "units": {
     "mon": {
-      "status": "in_progress",
+      "status": "done",
       "renders": {
         "flow": "PHb01kXML57yW7SLar7M",
         "lacquer_9x16_node": "gSjGLTEKeIqDK0bwM85p",
@@ -84,7 +84,24 @@
         "teahouse": "N67qtCbIj09jCBGIJsE1 -> social/2026-12/osmanthus-teahouse-lucent-9x16.jpg",
         "diptych": "tS8MC6BIn8eyE4eP2cd3 -> social/2026-12/osmanthus-lacquer-teahouse-diptych.jpg"
       },
-      "rejected_notes": "FdNg: faint box behind PARALLAX; Iyp, 9VR: blue-tinted A in PARALLAX"
+      "rejected_notes": "FdNg: faint box behind PARALLAX; Iyp, 9VR: blue-tinted A in PARALLAX",
+      "canva_design": "DAHdHSTkdso (copy of DAHdAy0FHas)",
+      "canva_assets": {
+        "lacquer": "MAHdHUHku8o",
+        "teahouse": "MAHdHSPt9n0",
+        "diptych": "MAHdHUD3r1U"
+      },
+      "files": [
+        "social/2026-12/p9-osmanthus-pair-v1-01.jpg",
+        "social/2026-12/p9-osmanthus-pair-v1-02.jpg",
+        "social/2026-12/p9-osmanthus-pair-v1-03.jpg",
+        "social/2026-12/p9-osmanthus-pair-v1-04.jpg",
+        "social/2026-12/p9-osmanthus-pair-v1-05.jpg",
+        "social/2026-12/story-mon-osmanthus.jpg"
+      ],
+      "feed_draft": "6b17907cb0e92e6cb1c5998c",
+      "story_draft": "6b17907c8f7a00e624f7e724",
+      "qa": "notes diffed vs label doc (table + slide subsets + caption); phone sizes >=28px; no market line on slide 5; top-left remnant check ok (<=8 levels, same as approved Santal)"
     },
     "tue": {
       "status": "todo"
