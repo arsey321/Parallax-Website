@@ -152,14 +152,29 @@
       "qa": "no scent names or ingredient props; lavender/vessel photo on cover replaced with plain paper; phone sizes ok"
     },
     "fri": {
-      "status": "in_progress"
+      "status": "done",
+      "canva_design": "DAHdXIPbzws (copy of DAHdXFFKa5A)",
+      "canva_edit": "https://www.canva.com/d/Ch0-EiZsJ8NCSFd",
+      "files": [
+        "social/2026-12/p12-storage-v1-01.jpg",
+        "social/2026-12/p12-storage-v1-02.jpg",
+        "social/2026-12/p12-storage-v1-03.jpg",
+        "social/2026-12/p12-storage-v1-04.jpg",
+        "social/2026-12/p12-storage-v1-05.jpg",
+        "social/2026-12/p12-storage-v1-06.jpg",
+        "social/2026-12/story-fri-storage.jpg"
+      ],
+      "feed_draft": "6b1b134f87a8e6ef8972d685",
+      "story_draft": "6b1b135387a8e6ef8972d694",
+      "credits": 0,
+      "qa": "generic, no scent named, no longevity/shelf-life promise, no market line; chart bars are solid shapes from the Safer tick; body >=37px, labels 28px; no single-word last lines; top-left remnants same as template"
     },
     "sat": {
       "status": "skipped",
       "why": "market post on hold; gift guide declined"
     },
     "sun": {
-      "status": "todo"
+      "status": "in_progress"
     }
   },
   "credits_spent": 7968,
