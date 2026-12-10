@@ -174,7 +174,14 @@
       "why": "market post on hold; gift guide declined"
     },
     "sun": {
-      "status": "in_progress"
+      "status": "in_progress",
+      "canva_design": "DAHdXdp9zRM (copy of DAHdAVO-etA)",
+      "canva_edit": "https://www.canva.com/d/XBbAnzqZgqNKh3w",
+      "crops": {
+        "cover": "social/2026-12/sandalwood-study-cover-crop-v1.jpg (Eclipse render, left shavings) -> MAHdXTrWgpA",
+        "shavings": "social/2026-12/sandalwood-study-shavings-crop-v1.jpg (Eclipse render) -> MAHdXU_tOFA",
+        "frost": "social/2026-12/sandalwood-study-frost-crop-v1.jpg (Solstice v2 render) -> MAHdXeOwL-Q"
+      }
     }
   },
   "credits_spent": 7968,
