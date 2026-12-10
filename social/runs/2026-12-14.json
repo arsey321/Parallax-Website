@@ -103,7 +103,7 @@
       "qa": "notes diffed vs label doc (table + slide subsets + caption); phone sizes >=28px; no market line on slide 5; top-left remnant check ok (<=8 levels, same as approved Santal)"
     },
     "tue": {
-      "status": "todo"
+      "status": "in_progress"
     },
     "wed": {
       "status": "done",
@@ -161,6 +161,20 @@
         "thu"
       ],
       "stopped_because": "per-run cap (4 units: reel counts as 2)"
+    },
+    {
+      "started": "2026-12-10T12:53:00-08:00",
+      "by": "scheduled task",
+      "units_planned": [
+        "tue",
+        "fri",
+        "sun"
+      ],
+      "verified_done_in_buffer": [
+        "mon",
+        "wed",
+        "thu"
+      ]
     }
   ],
   "report_sent": false
