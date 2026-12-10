@@ -1,6 +1,6 @@
 {
   "scope": "week of 2026-12-14",
-  "status": "in_progress",
+  "status": "complete",
   "plan_approved_by": "Arsey in chat, 2026-12-07 ~20:50 PT",
   "decisions": {
     "market_posts": "on hold (market availability not locked); no find-us posts",
@@ -174,14 +174,31 @@
       "why": "market post on hold; gift guide declined"
     },
     "sun": {
-      "status": "in_progress",
+      "status": "done",
       "canva_design": "DAHdXdp9zRM (copy of DAHdAVO-etA)",
       "canva_edit": "https://www.canva.com/d/XBbAnzqZgqNKh3w",
       "crops": {
         "cover": "social/2026-12/sandalwood-study-cover-crop-v1.jpg (Eclipse render, left shavings) -> MAHdXTrWgpA",
         "shavings": "social/2026-12/sandalwood-study-shavings-crop-v1.jpg (Eclipse render) -> MAHdXU_tOFA",
         "frost": "social/2026-12/sandalwood-study-frost-crop-v1.jpg (Solstice v2 render) -> MAHdXeOwL-Q"
-      }
+      },
+      "files": [
+        "social/2026-12/p13-sandalwood-v1-01.jpg",
+        "social/2026-12/p13-sandalwood-v1-02.jpg",
+        "social/2026-12/p13-sandalwood-v1-03.jpg",
+        "social/2026-12/p13-sandalwood-v1-04.jpg",
+        "social/2026-12/p13-sandalwood-v1-05.jpg",
+        "social/2026-12/story-sun-sandalwood.jpg"
+      ],
+      "feed_draft": "6b1b150b699ba699247d019a",
+      "story_draft": "6b1b150f77b2a2a4c5fcfa20",
+      "credits": 0,
+      "notes_check": "label doc rev 27: Eclipse HEART Sandalwood · Violet · Vanilla; Solstice (draft) HEART Sandalwood · Iris · Violet; slide 5 and caption use only these words",
+      "facts_sources": [
+        "ISO 3518 (sample pdf): oil steam-distilled from heartwood; Z-alpha-santalol 41-55%, Z-beta-santalol 16-24%; odour sweet, woody, persistent",
+        "Wikipedia Santalum album: IUCN Vulnerable; fragrance develops after ~10 yrs, harvest after 20+; overexploitation"
+      ],
+      "qa": "no molecule/synthetic/how-we-build claims; osmanthus line art covered with plain paper bg on slide 2; two petal remnants on cover patched with paper-colour shapes; pyramid rows keep template's tight letter spacing (known exception), opened with spaces and 36px"
     }
   },
   "credits_spent": 7968,
@@ -214,7 +231,15 @@
         "mon",
         "wed",
         "thu"
-      ]
+      ],
+      "ended": "2026-12-10T13:10:00-08:00",
+      "units_done": [
+        "tue",
+        "fri",
+        "sun"
+      ],
+      "stopped_because": "all units done",
+      "credits": 0
     }
   ],
   "report_sent": false
