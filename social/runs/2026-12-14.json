@@ -12,7 +12,9 @@
     "osmanthus_dec13_caption": "molecule sentence removed 2026-12-07",
     "gift_guide": "no (Arsey, 2026-12-07 21:44 PT)"
   },
-  "pending_decisions": [],
+  "pending_decisions": [
+    "Dec 13 osmanthus study (scheduled, 6b160bd3ae5ec0475a865cf9) slide 4 image p7-osmanthus-v2-04.jpg still says 'We build our osmanthus the engineer's way, from the molecules...' which conflicts with the Dec 7 'never say we use molecules' decision (only the caption line was removed). Not edited: scheduled post, Arsey to decide."
+  ],
   "plan": [
     {
       "unit": "mon",
