@@ -242,5 +242,6 @@
       "credits": 0
     }
   ],
-  "report_sent": false
+  "report_sent": true,
+  "state_doc_updated": "2026-12-10 run 2"
 }
