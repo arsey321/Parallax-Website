@@ -105,7 +105,23 @@
       "qa": "notes diffed vs label doc (table + slide subsets + caption); phone sizes >=28px; no market line on slide 5; top-left remnant check ok (<=8 levels, same as approved Santal)"
     },
     "tue": {
-      "status": "in_progress"
+      "status": "done",
+      "canva_design": "DAHdXFFKa5A (copy of DAHdAVPeRIA)",
+      "canva_edit": "https://www.canva.com/d/tb8eE8P-tW5jJbq",
+      "files": [
+        "social/2026-12/p11-skin-test-v1-01.jpg",
+        "social/2026-12/p11-skin-test-v1-02.jpg",
+        "social/2026-12/p11-skin-test-v1-03.jpg",
+        "social/2026-12/p11-skin-test-v1-04.jpg",
+        "social/2026-12/p11-skin-test-v1-05.jpg",
+        "social/2026-12/p11-skin-test-v1-06.jpg",
+        "social/2026-12/story-tue-skin-test.jpg"
+      ],
+      "feed_draft": "6b1b1293699ba699247c01b1",
+      "credits": 0,
+      "note": "Buffer upload_asset refused (connector needs extra permission); create_post with URL image assets works, same as earlier drafts",
+      "story_draft": "6b1b1299699ba699247c01b4",
+      "qa": "no scent names; no market line; text-only typographic slides (no imagery); body >=37px, labels/footnote/CTA 28px; top-left remnants <=6 levels on dark, <=12 on slide 2 paper texture (same template as approved EDT post); grid lines aligned to ticks"
     },
     "wed": {
       "status": "done",
@@ -136,7 +152,7 @@
       "qa": "no scent names or ingredient props; lavender/vessel photo on cover replaced with plain paper; phone sizes ok"
     },
     "fri": {
-      "status": "todo"
+      "status": "in_progress"
     },
     "sat": {
       "status": "skipped",
