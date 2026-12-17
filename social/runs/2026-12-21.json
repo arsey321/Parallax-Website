@@ -55,17 +55,41 @@
         "flow": "PHb01kXML57yW7SLar7M",
         "saddle_9x16_node": "NYESCU2wk2G6fhkeGLeQ",
         "sheen_9x16_node": "mOZ059ufaJmRJMpJGiBZ",
-        "diptych_4x5_node": "bRegPHWI1vyGN1sggxBo"
-      }
+        "diptych_4x5_node": "bRegPHWI1vyGN1sggxBo",
+        "generations_count": 3,
+        "saddle_gens": [
+          "TnDJYPXrE0S1L5epTXu5",
+          "cDcac6H0ZdIUgfbPZw5O",
+          "H1PexopSdKQb3fYGvRRx"
+        ],
+        "sheen_gens": [
+          "oakr1Eht4SmJ0uguJQBj",
+          "0R26GhRh4E76XsCHjjxW",
+          "yNtdgx5eWFVLb9pJzD0A"
+        ],
+        "diptych_gens": [
+          "0RcrhEh1TucxDwc0gQFs",
+          "8xd45taQpSTpOgcmAqjf",
+          "j64JwfoU5dBCDJBVaK9J"
+        ]
+      },
+      "canva_design": "DAHeBN8kALs (copy of DAHdHSTkdso)",
+      "canva_edit": "https://www.canva.com/d/I_ZBH0L_gmBDuGH"
     },
     "tue": {
-      "status": "todo"
+      "status": "todo",
+      "canva_design": "DAHeBNeB_4I (copy of DAHdXIPbzws)",
+      "canva_edit": "https://www.canva.com/d/cEsnYzjXojyq-c7"
     },
     "wed": {
-      "status": "todo"
+      "status": "todo",
+      "canva_design": "DAHeBKuu-ls (copy of DAHdB8pzYmI)",
+      "canva_edit": "https://www.canva.com/d/i_tlYZPqcc1whcY"
     },
     "thu": {
-      "status": "todo"
+      "status": "todo",
+      "canva_design": "DAHeBGRbDuo (copy of DAHdXIPbzws)",
+      "canva_edit": "https://www.canva.com/d/zNsmv7ndOj71_zX"
     },
     "fri": {
       "status": "todo"
