@@ -50,7 +50,7 @@
   ],
   "units": {
     "mon": {
-      "status": "in_progress",
+      "status": "done",
       "renders": {
         "flow": "PHb01kXML57yW7SLar7M",
         "saddle_9x16_node": "NYESCU2wk2G6fhkeGLeQ",
@@ -97,10 +97,11 @@
         "social/2026-12/story-mon-saffron.jpg"
       ],
       "qa": "notes diffed vs label doc (Sheen still marked draft there); labels read letter by letter; stray light remnant on slide 2 (in template since Santal intro) covered",
-      "feed_draft": "6b244dd2ea7ebae1f089e5b9"
+      "feed_draft": "6b244dd2ea7ebae1f089e5b9",
+      "story_draft": "6b244dfb95d4454f0413a8a9"
     },
     "tue": {
-      "status": "in_progress",
+      "status": "done",
       "canva_design": "DAHeBNeB_4I (copy of DAHdXIPbzws)",
       "canva_edit": "https://www.canva.com/d/cEsnYzjXojyq-c7",
       "files": [
@@ -112,20 +113,26 @@
         "social/2026-12/p15-where-to-wear-v1-06.jpg",
         "social/2026-12/story-tue-where-to-wear.jpg"
       ],
-      "qa": "generic, no scent named, no longevity or market line; body >=37px, labels 28px"
+      "qa": "generic, no scent named, no longevity or market line; body >=37px, labels 28px",
+      "feed_draft": "6b244dfcea7ebae1f08a00c5",
+      "story_draft": "6b244dfdea7ebae1f08a00c6",
+      "credits": 0
     },
     "wed": {
-      "status": "in_progress",
+      "status": "done",
       "canva_design": "DAHeBKuu-ls (copy of DAHdB8pzYmI)",
       "canva_edit": "https://www.canva.com/d/i_tlYZPqcc1whcY",
       "files": [
         "social/2026-12/p16-osmanthus-dusk-dawn-v1-01.jpg",
         "social/2026-12/story-wed-osmanthus-dusk-dawn.jpg"
       ],
-      "qa": "approved diptych; title changed from 'Night or day?' to 'Dusk or dawn?'"
+      "qa": "approved diptych; title changed from 'Night or day?' to 'Dusk or dawn?'",
+      "feed_draft": "6b244dfdea7ebae1f08a077f",
+      "story_draft": "6b244dfe0c365b87291195a8",
+      "credits": 0
     },
     "thu": {
-      "status": "in_progress",
+      "status": "done",
       "canva_design": "DAHeBGRbDuo (copy of DAHdXIPbzws)",
       "canva_edit": "https://www.canva.com/d/zNsmv7ndOj71_zX",
       "files": [
@@ -137,16 +144,22 @@
         "social/2026-12/p17-words-for-smells-v1-06.jpg",
         "social/2026-12/story-thu-words-for-smells.jpg"
       ],
-      "qa": "generic, no scent named; body >=37px, labels 28px"
+      "qa": "generic, no scent named; body >=37px, labels 28px",
+      "feed_draft": "6b244dfeff6fe2967a5c91ee",
+      "story_draft": "6b244dffb4fc6995a7ccd27c",
+      "credits": 0
     },
     "fri": {
-      "status": "todo"
+      "status": "todo",
+      "notes": "base: copy DAHdHSFgWuc (p10 day/night, 5 pages). Idea: hold up a thumb, close one eye then the other; the thumb seems to move. Sketches only, no scent names; avoid the flask/dropper slide. Next free file number p18."
     },
     "sat": {
-      "status": "todo"
+      "status": "todo",
+      "notes": "base: copy DAHeBKuu-ls; swap photo to approved Rose diptych MAHdAibFI_o. Title beside mark at left 178, top 52. File p19."
     },
     "sun": {
-      "status": "todo"
+      "status": "todo",
+      "notes": "base: copy DAHdXdp9zRM (sandalwood study). Use crops of saffron-saddle / saffron-sheen renders (0 credits). Generic facts with sources; end on label hearts: Saddle Saffron · Incense · Rose, Sheen (draft) Saffron · Iris · Rose. File p20."
     }
   },
   "credits_spent": 2988,
@@ -160,10 +173,26 @@
         "tue",
         "wed",
         "thu"
-      ]
+      ],
+      "units_done": [
+        "mon",
+        "tue",
+        "wed",
+        "thu"
+      ],
+      "ended": "2026-12-17T13:03:07-08:00",
+      "stopped_because": "per-run cap (4 units)",
+      "credits": 2988
     }
   ],
   "alerted": false,
   "report_sent": false,
-  "credits_balance_now": 48089
+  "credits_balance_now": 48089,
+  "build_notes": "Story = cover at 960 wide centred on a blurred (40px), 0.45-brightness copy, 1080x1920. Buffer create_post accepts image.url with raw.githubusercontent links. Full-bleed photo overlap warnings in Canva are intended. The pair-intro template slide 2 has a light background remnant at x392-447 y1253-1279: cover it with a #050402 shape (done on the Saffron copy).",
+  "report_notes": [
+    "the slide 2 remnant is visible in the published Santal and Osmanthus intros",
+    "Saffron Sheen is still marked draft in the label doc",
+    "new Saffron renders need Arsey's approval",
+    "ElevenLabs charged 2,988, half the 5,973 estimate"
+  ]
 }
