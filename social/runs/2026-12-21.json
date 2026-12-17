@@ -96,7 +96,8 @@
         "social/2026-12/p14-saffron-pair-v1-05.jpg",
         "social/2026-12/story-mon-saffron.jpg"
       ],
-      "qa": "notes diffed vs label doc (Sheen still marked draft there); labels read letter by letter; stray light remnant on slide 2 (in template since Santal intro) covered"
+      "qa": "notes diffed vs label doc (Sheen still marked draft there); labels read letter by letter; stray light remnant on slide 2 (in template since Santal intro) covered",
+      "feed_draft": "6b244dd2ea7ebae1f089e5b9"
     },
     "tue": {
       "status": "in_progress",
