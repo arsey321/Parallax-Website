@@ -75,13 +75,19 @@
       },
       "canva_design": "DAHeBN8kALs (copy of DAHdHSTkdso)",
       "canva_edit": "https://www.canva.com/d/I_ZBH0L_gmBDuGH",
-      "credits": 5973,
+      "credits": 2988,
       "picks": {
         "saddle": "H1PexopSdKQb3fYGvRRx -> social/2026-12/saffron-saddle-umbra-9x16.jpg",
         "sheen": "0R26GhRh4E76XsCHjjxW -> social/2026-12/saffron-sheen-lucent-9x16.jpg",
         "diptych": "8xd45taQpSTpOgcmAqjf -> social/2026-12/saffron-saddle-sheen-diptych.jpg"
       },
-      "rejected_notes": "yNtd: blue-tinted A in PARALLAX"
+      "rejected_notes": "yNtd: blue-tinted A in PARALLAX",
+      "credits_note": "estimate said 5973; account usage moved 2988",
+      "canva_assets": {
+        "saddle": "MAHeBcdj5yI",
+        "sheen": "MAHeBVM-530",
+        "diptych": "MAHeBaZN3b4"
+      }
     },
     "tue": {
       "status": "todo",
@@ -108,7 +114,7 @@
       "status": "todo"
     }
   },
-  "credits_spent": 5973,
+  "credits_spent": 2988,
   "credits_balance_start": 51077,
   "runs": [
     {
@@ -123,5 +129,6 @@
     }
   ],
   "alerted": false,
-  "report_sent": false
+  "report_sent": false,
+  "credits_balance_now": 48089
 }
