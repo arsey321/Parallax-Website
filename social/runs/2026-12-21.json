@@ -1,0 +1,90 @@
+{
+  "scope": "week of 2026-12-21",
+  "status": "in_progress",
+  "plan_basis": "state doc: Saffron intro + saffron study after the intro; rest per parallax-instagram-week mix. Unattended, Arsey reviews drafts.",
+  "buffer_check": "2026-12-17: no feed or story posts exist for Dec 21-27",
+  "decisions": {
+    "osmanthus_reel": "not built: state doc has no approved Osmanthus reel or slot",
+    "market_posts": "on hold",
+    "material_studies": "generic; never how we build ours"
+  },
+  "pending_decisions": [
+    "Osmanthus reel: approve it and pick a slot (~4,848 credits)"
+  ],
+  "plan": [
+    {
+      "unit": "mon",
+      "what": "Saffron pair intro carousel (Saddle / Sheen)",
+      "when": "2026-12-21T18:30:00-08:00"
+    },
+    {
+      "unit": "tue",
+      "what": "Field guide 05: Where to wear it (generic: where to spray, how many; no longevity claims)",
+      "when": "2026-12-22T18:30:00-08:00"
+    },
+    {
+      "unit": "wed",
+      "what": "Osmanthus 'Night or day?' single (approved diptych; copy of Santal P8)",
+      "when": "2026-12-23T18:30:00-08:00"
+    },
+    {
+      "unit": "thu",
+      "what": "Field guide 06: Words for smells (generic glossary)",
+      "when": "2026-12-24T18:30:00-08:00"
+    },
+    {
+      "unit": "fri",
+      "what": "Brand-system: Why 'Parallax'? (thumb test; sketches; no scent names)",
+      "when": "2026-12-25T18:30:00-08:00"
+    },
+    {
+      "unit": "sat",
+      "what": "Rose 'Which would you reach for?' single (approved Rose diptych)",
+      "when": "2026-12-26T10:00:00-08:00"
+    },
+    {
+      "unit": "sun",
+      "what": "Material study 03: saffron, generic; ends on Saddle + Sheen hearts",
+      "when": "2026-12-27T18:00:00-08:00"
+    }
+  ],
+  "units": {
+    "mon": {
+      "status": "todo"
+    },
+    "tue": {
+      "status": "todo"
+    },
+    "wed": {
+      "status": "todo"
+    },
+    "thu": {
+      "status": "todo"
+    },
+    "fri": {
+      "status": "todo"
+    },
+    "sat": {
+      "status": "todo"
+    },
+    "sun": {
+      "status": "todo"
+    }
+  },
+  "credits_spent": 0,
+  "credits_balance_start": 51077,
+  "runs": [
+    {
+      "started": "2026-12-17T12:53:00-08:00",
+      "by": "scheduled task",
+      "units_planned": [
+        "mon",
+        "tue",
+        "wed",
+        "thu"
+      ]
+    }
+  ],
+  "alerted": false,
+  "report_sent": false
+}
