@@ -87,22 +87,56 @@
         "saddle": "MAHeBcdj5yI",
         "sheen": "MAHeBVM-530",
         "diptych": "MAHeBaZN3b4"
-      }
+      },
+      "files": [
+        "social/2026-12/p14-saffron-pair-v1-01.jpg",
+        "social/2026-12/p14-saffron-pair-v1-02.jpg",
+        "social/2026-12/p14-saffron-pair-v1-03.jpg",
+        "social/2026-12/p14-saffron-pair-v1-04.jpg",
+        "social/2026-12/p14-saffron-pair-v1-05.jpg",
+        "social/2026-12/story-mon-saffron.jpg"
+      ],
+      "qa": "notes diffed vs label doc (Sheen still marked draft there); labels read letter by letter; stray light remnant on slide 2 (in template since Santal intro) covered"
     },
     "tue": {
-      "status": "todo",
+      "status": "in_progress",
       "canva_design": "DAHeBNeB_4I (copy of DAHdXIPbzws)",
-      "canva_edit": "https://www.canva.com/d/cEsnYzjXojyq-c7"
+      "canva_edit": "https://www.canva.com/d/cEsnYzjXojyq-c7",
+      "files": [
+        "social/2026-12/p15-where-to-wear-v1-01.jpg",
+        "social/2026-12/p15-where-to-wear-v1-02.jpg",
+        "social/2026-12/p15-where-to-wear-v1-03.jpg",
+        "social/2026-12/p15-where-to-wear-v1-04.jpg",
+        "social/2026-12/p15-where-to-wear-v1-05.jpg",
+        "social/2026-12/p15-where-to-wear-v1-06.jpg",
+        "social/2026-12/story-tue-where-to-wear.jpg"
+      ],
+      "qa": "generic, no scent named, no longevity or market line; body >=37px, labels 28px"
     },
     "wed": {
-      "status": "todo",
+      "status": "in_progress",
       "canva_design": "DAHeBKuu-ls (copy of DAHdB8pzYmI)",
-      "canva_edit": "https://www.canva.com/d/i_tlYZPqcc1whcY"
+      "canva_edit": "https://www.canva.com/d/i_tlYZPqcc1whcY",
+      "files": [
+        "social/2026-12/p16-osmanthus-dusk-dawn-v1-01.jpg",
+        "social/2026-12/story-wed-osmanthus-dusk-dawn.jpg"
+      ],
+      "qa": "approved diptych; title changed from 'Night or day?' to 'Dusk or dawn?'"
     },
     "thu": {
-      "status": "todo",
+      "status": "in_progress",
       "canva_design": "DAHeBGRbDuo (copy of DAHdXIPbzws)",
-      "canva_edit": "https://www.canva.com/d/zNsmv7ndOj71_zX"
+      "canva_edit": "https://www.canva.com/d/zNsmv7ndOj71_zX",
+      "files": [
+        "social/2026-12/p17-words-for-smells-v1-01.jpg",
+        "social/2026-12/p17-words-for-smells-v1-02.jpg",
+        "social/2026-12/p17-words-for-smells-v1-03.jpg",
+        "social/2026-12/p17-words-for-smells-v1-04.jpg",
+        "social/2026-12/p17-words-for-smells-v1-05.jpg",
+        "social/2026-12/p17-words-for-smells-v1-06.jpg",
+        "social/2026-12/story-thu-words-for-smells.jpg"
+      ],
+      "qa": "generic, no scent named; body >=37px, labels 28px"
     },
     "fri": {
       "status": "todo"
