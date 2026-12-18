@@ -150,7 +150,7 @@
       "credits": 0
     },
     "fri": {
-      "status": "in_progress",
+      "status": "done",
       "notes": "base: copy DAHdHSFgWuc (p10 day/night, 5 pages). Idea: hold up a thumb, close one eye then the other; the thumb seems to move. Sketches only, no scent names; avoid the flask/dropper slide. Next free file number p18.",
       "canva_design": "DAHeCgAplbk (copy of DAHdHSFgWuc)",
       "canva_edit": "https://www.canva.com/d/SE6OchMp_77dHoD",
@@ -171,17 +171,25 @@
         "social/2026-12/p18-left-eye-v1.png",
         "social/2026-12/p18-right-eye-v1.png",
         "social/2026-12/p18-parallax-diagram-v1.png"
-      ]
+      ],
+      "feed_draft": "6b24a1931944729d88a4af91",
+      "story_draft": "6b24a19351188606e60c9cd5",
+      "credits": 0,
+      "qa": "sketches only, no scent named; idea shown with the approved bottle sketches in front of a drawn fir tree instead of a thumb drawing; body 37px"
     },
     "sat": {
-      "status": "in_progress",
+      "status": "done",
       "notes": "base: copy DAHeBKuu-ls; swap photo to approved Rose diptych MAHdAibFI_o. Title beside mark at left 178, top 52. File p19.",
       "canva_design": "DAHeCml5Xmc (copy of DAHeBKuu-ls)",
       "canva_edit": "https://www.canva.com/d/yq0Tz98yv6as5oX",
       "files": [
         "social/2026-12/p19-rose-which-first-v1-01.jpg",
         "social/2026-12/story-sat-rose-which-first.jpg"
-      ]
+      ],
+      "feed_draft": "6b24a1941944729d88a4af92",
+      "story_draft": "6b24a1941944729d88a4af93",
+      "credits": 0,
+      "qa": "approved diptych; caption notes match label doc pyramids; title Which rose first?"
     },
     "sun": {
       "status": "in_progress",
@@ -225,7 +233,10 @@
         "sat",
         "sun"
       ],
-      "units_done": []
+      "units_done": [
+        "fri",
+        "sat"
+      ]
     }
   ],
   "alerted": false,
