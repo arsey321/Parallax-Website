@@ -150,8 +150,10 @@
       "credits": 0
     },
     "fri": {
-      "status": "todo",
-      "notes": "base: copy DAHdHSFgWuc (p10 day/night, 5 pages). Idea: hold up a thumb, close one eye then the other; the thumb seems to move. Sketches only, no scent names; avoid the flask/dropper slide. Next free file number p18."
+      "status": "in_progress",
+      "notes": "base: copy DAHdHSFgWuc (p10 day/night, 5 pages). Idea: hold up a thumb, close one eye then the other; the thumb seems to move. Sketches only, no scent names; avoid the flask/dropper slide. Next free file number p18.",
+      "canva_design": "DAHeCgAplbk (copy of DAHdHSFgWuc)",
+      "canva_edit": "https://www.canva.com/d/SE6OchMp_77dHoD"
     },
     "sat": {
       "status": "todo",
@@ -183,6 +185,16 @@
       "ended": "2026-12-17T13:03:07-08:00",
       "stopped_because": "per-run cap (4 units)",
       "credits": 2988
+    },
+    {
+      "started": "2026-12-17T18:52:00-08:00",
+      "by": "scheduled task",
+      "units_planned": [
+        "fri",
+        "sat",
+        "sun"
+      ],
+      "units_done": []
     }
   ],
   "alerted": false,
