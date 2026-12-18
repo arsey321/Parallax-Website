@@ -155,27 +155,44 @@
       "canva_design": "DAHeCgAplbk (copy of DAHdHSFgWuc)",
       "canva_edit": "https://www.canva.com/d/SE6OchMp_77dHoD",
       "files": [
-        "social/2026-12/p18-left-eye-v1.png",
-        "social/2026-12/p18-right-eye-v1.png",
-        "social/2026-12/p18-parallax-diagram-v1.png"
+        "social/2026-12/p18-why-parallax-v1-01.jpg",
+        "social/2026-12/p18-why-parallax-v1-02.jpg",
+        "social/2026-12/p18-why-parallax-v1-03.jpg",
+        "social/2026-12/p18-why-parallax-v1-04.jpg",
+        "social/2026-12/p18-why-parallax-v1-05.jpg",
+        "social/2026-12/story-fri-why-parallax.jpg"
       ],
       "canva_assets": {
         "left": "MAHeCisC9y8",
         "right": "MAHeCtg0Rc8",
         "diagram": "MAHeCvKDyN0"
-      }
+      },
+      "art": [
+        "social/2026-12/p18-left-eye-v1.png",
+        "social/2026-12/p18-right-eye-v1.png",
+        "social/2026-12/p18-parallax-diagram-v1.png"
+      ]
     },
     "sat": {
       "status": "in_progress",
       "notes": "base: copy DAHeBKuu-ls; swap photo to approved Rose diptych MAHdAibFI_o. Title beside mark at left 178, top 52. File p19.",
       "canva_design": "DAHeCml5Xmc (copy of DAHeBKuu-ls)",
-      "canva_edit": "https://www.canva.com/d/yq0Tz98yv6as5oX"
+      "canva_edit": "https://www.canva.com/d/yq0Tz98yv6as5oX",
+      "files": [
+        "social/2026-12/p19-rose-which-first-v1-01.jpg",
+        "social/2026-12/story-sat-rose-which-first.jpg"
+      ]
     },
     "sun": {
       "status": "in_progress",
       "notes": "base: copy DAHdXdp9zRM (sandalwood study). Use crops of saffron-saddle / saffron-sheen renders (0 credits). Generic facts with sources; end on label hearts: Saddle Saffron · Incense · Rose, Sheen (draft) Saffron · Iris · Rose. File p20.",
       "canva_design": "DAHeCsyQCac (copy of DAHdXdp9zRM)",
-      "canva_edit": "https://www.canva.com/d/i-n9qUnxNtOo9k5"
+      "canva_edit": "https://www.canva.com/d/i-n9qUnxNtOo9k5",
+      "canva_assets": {
+        "cover": "MAHeCn2PHbM",
+        "threads": "MAHeCknOkD8",
+        "metal": "MAHeCkBAUzI"
+      }
     }
   },
   "credits_spent": 2988,
