@@ -261,7 +261,7 @@
     }
   ],
   "alerted": false,
-  "report_sent": false,
+  "report_sent": true,
   "credits_balance_now": 48089,
   "build_notes": "Story = cover at 960 wide centred on a blurred (40px), 0.45-brightness copy, 1080x1920. Buffer create_post accepts image.url with raw.githubusercontent links. Full-bleed photo overlap warnings in Canva are intended. The pair-intro template slide 2 has a light background remnant at x392-447 y1253-1279: cover it with a #050402 shape (done on the Saffron copy).",
   "report_notes": [
