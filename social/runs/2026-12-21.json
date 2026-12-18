@@ -1,6 +1,6 @@
 {
   "scope": "week of 2026-12-21",
-  "status": "in_progress",
+  "status": "complete",
   "plan_basis": "state doc: Saffron intro + saffron study after the intro; rest per parallax-instagram-week mix. Unattended, Arsey reviews drafts.",
   "buffer_check": "2026-12-17: no feed or story posts exist for Dec 21-27",
   "decisions": {
@@ -192,7 +192,7 @@
       "qa": "approved diptych; caption notes match label doc pyramids; title Which rose first?"
     },
     "sun": {
-      "status": "in_progress",
+      "status": "done",
       "notes": "base: copy DAHdXdp9zRM (sandalwood study). Use crops of saffron-saddle / saffron-sheen renders (0 credits). Generic facts with sources; end on label hearts: Saddle Saffron · Incense · Rose, Sheen (draft) Saffron · Iris · Rose. File p20.",
       "canva_design": "DAHeCsyQCac (copy of DAHdXdp9zRM)",
       "canva_edit": "https://www.canva.com/d/i-n9qUnxNtOo9k5",
@@ -208,6 +208,15 @@
         "social/2026-12/p20-saffron-v1-04.jpg",
         "social/2026-12/p20-saffron-v2-05.jpg",
         "social/2026-12/story-sun-saffron.jpg"
+      ],
+      "feed_draft": "6b24a1e251188606e60ce01a",
+      "story_draft": "6b24a1e2c0c7ba1de171a53f",
+      "credits": 0,
+      "qa": "hearts match label doc (Sheen still draft there); images are crops of the saffron renders, no label text in frame; slide 5 v2 clears a label that touched the pyramid line",
+      "fact_sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8621395/ (safranal, fresh saffron odorless, ~150,000 flowers per kg, hand harvest, producers)",
+        "https://tu-dresden.de/tu-dresden/newsportal/news/raetsel-geloest-dresdner-biologen-klaeren-genetische-herkunft-des-safran-krokus (150,000-200,000 flowers per kg, three stigmas)",
+        "https://everfumed.com/what-does-saffron-smell-like/ (scent words)"
       ]
     }
   },
@@ -243,8 +252,12 @@
       ],
       "units_done": [
         "fri",
-        "sat"
-      ]
+        "sat",
+        "sun"
+      ],
+      "ended": "2026-12-17T19:02:00-08:00",
+      "stopped_because": "all units done",
+      "credits": 0
     }
   ],
   "alerted": false,
