@@ -77,20 +77,20 @@
       "canva_edit": "https://www.canva.com/d/I_ZBH0L_gmBDuGH",
       "credits": 2988,
       "picks": {
-        "saddle": "H1PexopSdKQb3fYGvRRx -> social/2026-12/saffron-saddle-umbra-9x16.jpg",
+        "saddle": "5I93ItdGulqo4wnfxkDm -> social/2026-12/saffron-saddle-umbra-9x16-v2.jpg (v1 H1PexopSdKQb3fYGvRRx had bergamot, replaced)",
         "sheen": "0R26GhRh4E76XsCHjjxW -> social/2026-12/saffron-sheen-lucent-9x16.jpg",
         "diptych": "8xd45taQpSTpOgcmAqjf -> social/2026-12/saffron-saddle-sheen-diptych.jpg"
       },
       "rejected_notes": "yNtd: blue-tinted A in PARALLAX",
       "credits_note": "estimate said 5973; account usage moved 2988",
       "canva_assets": {
-        "saddle": "MAHeBcdj5yI",
+        "saddle": "MAHeRCS_WRU",
         "sheen": "MAHeBVM-530",
         "diptych": "MAHeBaZN3b4"
       },
       "files": [
         "social/2026-12/p14-saffron-pair-v1-01.jpg",
-        "social/2026-12/p14-saffron-pair-v1-02.jpg",
+        "social/2026-12/p14-saffron-pair-v2-02.jpg",
         "social/2026-12/p14-saffron-pair-v1-03.jpg",
         "social/2026-12/p14-saffron-pair-v1-04.jpg",
         "social/2026-12/p14-saffron-pair-v1-05.jpg",
@@ -108,8 +108,15 @@
         "canva_asset": "MAHeRCS_WRU",
         "slide_2": "social/2026-12/p14-saffron-pair-v2-02.jpg",
         "credits": 518,
-        "buffer": "NOT yet swapped in feed draft 6b244dd2ea7ebae1f089e5b9: Buffer connector needs reconnecting with upload permission",
-        "alt_slide_2": "Slide 2 of 5: 01 / Umbra. Saffron Saddle. Saffron, incense, rose, leather. Deep, for after dark. The black bottle on stitched dark saddle leather with saffron threads and pieces of incense resin."
+        "buffer": "done 2026-12-20: feed draft 6b244dd2ea7ebae1f089e5b9 now uses slide 2 v2, still a draft",
+        "alt_slide_2": "Slide 2 of 5: 01 / Umbra. Saffron Saddle. Saffron, incense, rose, leather. Deep, for after dark. The black bottle on stitched dark saddle leather with saffron threads and pieces of incense resin.",
+        "buffer_assets": [
+          "6b27cc1e15ed6f0fc06cc834",
+          "6b27cc187d05501a253c3eee",
+          "6b27cc1fbe1551a467d40465",
+          "6b27cc207d05501a253c3ef7",
+          "6b27cc21437a3cfb8ff8cec7"
+        ]
       }
     },
     "tue": {
@@ -275,7 +282,7 @@
   "alerted": false,
   "report_sent": true,
   "credits_balance_now": 48089,
-  "build_notes": "Story = cover at 960 wide centred on a blurred (40px), 0.45-brightness copy, 1080x1920. Buffer create_post accepts image.url with raw.githubusercontent links. Full-bleed photo overlap warnings in Canva are intended. The pair-intro template slide 2 has a light background remnant at x392-447 y1253-1279: cover it with a #050402 shape (done on the Saffron copy).",
+  "build_notes": "Story = cover at 960 wide centred on a blurred (40px), 0.45-brightness copy, 1080x1920. Buffer create_post accepts image.url with raw.githubusercontent links. Full-bleed photo overlap warnings in Canva are intended. The pair-intro template slide 2 has a light background remnant at x392-447 y1253-1279: cover it with a #050402 shape (done on the Saffron copy). Buffer now takes media only by asset id: upload_asset(url) first, then attach { image: { id } }.",
   "report_notes": [
     "the slide 2 remnant is visible in the published Santal and Osmanthus intros",
     "Saffron Sheen is still marked draft in the label doc",
