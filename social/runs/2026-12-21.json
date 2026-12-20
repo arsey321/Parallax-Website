@@ -98,7 +98,19 @@
       ],
       "qa": "notes diffed vs label doc (Sheen still marked draft there); labels read letter by letter; stray light remnant on slide 2 (in template since Santal intro) covered",
       "feed_draft": "6b244dd2ea7ebae1f089e5b9",
-      "story_draft": "6b244dfb95d4454f0413a8a9"
+      "story_draft": "6b244dfb95d4454f0413a8a9",
+      "revision_2026-12-20": {
+        "why": "Arsey: swap the citrus (halved bergamot) on the Saddle photo for incense",
+        "edit_node": "ZdumahYmmwvHrX4TPEC4",
+        "pick": "5I93ItdGulqo4wnfxkDm",
+        "other_take": "k76warM7WDlxKc4DU2U6",
+        "hero": "social/2026-12/saffron-saddle-umbra-9x16-v2.jpg",
+        "canva_asset": "MAHeRCS_WRU",
+        "slide_2": "social/2026-12/p14-saffron-pair-v2-02.jpg",
+        "credits": 518,
+        "buffer": "NOT yet swapped in feed draft 6b244dd2ea7ebae1f089e5b9: Buffer connector needs reconnecting with upload permission",
+        "alt_slide_2": "Slide 2 of 5: 01 / Umbra. Saffron Saddle. Saffron, incense, rose, leather. Deep, for after dark. The black bottle on stitched dark saddle leather with saffron threads and pieces of incense resin."
+      }
     },
     "tue": {
       "status": "done",
@@ -220,7 +232,7 @@
       ]
     }
   },
-  "credits_spent": 2988,
+  "credits_spent": 3506,
   "credits_balance_start": 51077,
   "runs": [
     {
