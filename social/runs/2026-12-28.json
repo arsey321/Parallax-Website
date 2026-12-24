@@ -135,7 +135,10 @@
       "inference": "fabric-marking caution is general care advice, not from the source"
     },
     "thu": {
-      "status": "todo"
+      "status": "in_progress",
+      "canva_design": "DAHerZL3uEY (copy of DAHeBN8kALs pages 1,2,5)",
+      "canva_edit": "https://www.canva.com/d/0ly46E6AJUOIvzC",
+      "renders": "reused approved: rose-hive-umbra.jpg MAHdA-dxrJQ (rose, honeycomb, ginger, woods); santal-eclipse-umbra.jpg MAHdAh7d1C8 (sandalwood, labdanum); osmanthus-lacquer-umbra-9x16.jpg MAHdHUHku8o (osmanthus, bergamot, incense resin)"
     },
     "fri": {
       "status": "todo"
