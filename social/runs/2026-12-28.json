@@ -1,0 +1,33 @@
+{
+  "scope": "week of 2026-12-28",
+  "status": "in_progress",
+  "plan_basis": "State doc has no plan for this week. Planned per parallax-instagram-week: Vanilla is next in the cadence ('Vanilla and Patchouli Aurora (January)'), so the Vanilla intro goes on Fri Jan 1 and a generic vanilla study follows on Sun Jan 3. Other days use approved renders and generic education (0 credits). Unattended; Arsey reviews drafts.",
+  "buffer_check": "2026-12-24 12:55 PT: no feed or story posts exist for Dec 28 - Jan 3",
+  "label_doc_rev": 27,
+  "decisions": {
+    "reel": "none: state doc names no approved reel and slot",
+    "market_posts": "on hold",
+    "material_studies": "generic; never how we build ours",
+    "saffron_renders": "awaiting Arsey's approval, not reused this week"
+  },
+  "pending_decisions": [],
+  "plan": [
+    {"unit": "mon", "what": "Field guide 07: Nose blind (why you stop smelling your own perfume; generic, no scent named)", "when": "2026-12-28T18:30:00-08:00"},
+    {"unit": "tue", "what": "Brand-system: Read the label (what each line on the bottle means; sketch bottle, no scent names)", "when": "2026-12-29T18:30:00-08:00"},
+    {"unit": "wed", "what": "Field guide 08: Scent families (generic fragrance-family explainer)", "when": "2026-12-30T18:30:00-08:00"},
+    {"unit": "thu", "what": "Three for midnight (NYE): approved Umbra heroes of Rose Hive, Santal Eclipse, Osmanthus Lacquer", "when": "2026-12-31T18:30:00-08:00"},
+    {"unit": "fri", "what": "Vanilla pair intro carousel (Smolder / Quartz); new 9:16 heroes + diptych", "when": "2027-01-01T18:30:00-08:00"},
+    {"unit": "sat", "what": "Three for the first morning: approved Lucent heroes of Rose Spark, Santal Solstice, Osmanthus Teahouse", "when": "2027-01-02T10:00:00-08:00"},
+    {"unit": "sun", "what": "Material study 04: vanilla, generic; ends on Smolder + Quartz hearts (crops of the vanilla renders)", "when": "2027-01-03T18:00:00-08:00"}
+  ],
+  "units": {
+    "mon": {"status": "todo"}, "tue": {"status": "todo"}, "wed": {"status": "todo"}, "thu": {"status": "todo"},
+    "fri": {"status": "todo"}, "sat": {"status": "todo"}, "sun": {"status": "todo"}
+  },
+  "credits_spent": 0,
+  "credits_balance_start": 47571,
+  "next_file_number": 21,
+  "runs": [{"started": "2026-12-24T12:52:00-08:00", "by": "scheduled task", "units_planned": ["mon","tue","wed","thu"], "units_done": []}],
+  "alerted": false,
+  "report_sent": false
+}
