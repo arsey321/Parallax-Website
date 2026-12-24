@@ -12,22 +12,84 @@
   },
   "pending_decisions": [],
   "plan": [
-    {"unit": "mon", "what": "Field guide 07: Nose blind (why you stop smelling your own perfume; generic, no scent named)", "when": "2026-12-28T18:30:00-08:00"},
-    {"unit": "tue", "what": "Brand-system: Read the label (what each line on the bottle means; sketch bottle, no scent names)", "when": "2026-12-29T18:30:00-08:00"},
-    {"unit": "wed", "what": "Field guide 08: Scent families (generic fragrance-family explainer)", "when": "2026-12-30T18:30:00-08:00"},
-    {"unit": "thu", "what": "Three for midnight (NYE): approved Umbra heroes of Rose Hive, Santal Eclipse, Osmanthus Lacquer", "when": "2026-12-31T18:30:00-08:00"},
-    {"unit": "fri", "what": "Vanilla pair intro carousel (Smolder / Quartz); new 9:16 heroes + diptych", "when": "2027-01-01T18:30:00-08:00"},
-    {"unit": "sat", "what": "Three for the first morning: approved Lucent heroes of Rose Spark, Santal Solstice, Osmanthus Teahouse", "when": "2027-01-02T10:00:00-08:00"},
-    {"unit": "sun", "what": "Material study 04: vanilla, generic; ends on Smolder + Quartz hearts (crops of the vanilla renders)", "when": "2027-01-03T18:00:00-08:00"}
+    {
+      "unit": "mon",
+      "what": "Field guide 07: Nose blind (why you stop smelling your own perfume; generic, no scent named)",
+      "when": "2026-12-28T18:30:00-08:00"
+    },
+    {
+      "unit": "tue",
+      "what": "Brand-system: Read the label (what each line on the bottle means; sketch bottle, no scent names)",
+      "when": "2026-12-29T18:30:00-08:00"
+    },
+    {
+      "unit": "wed",
+      "what": "Field guide 08: Scent in the cold (why scent feels quieter in winter; generic, no longevity promises)",
+      "when": "2026-12-30T18:30:00-08:00"
+    },
+    {
+      "unit": "thu",
+      "what": "Three for midnight (NYE): approved Umbra heroes of Rose Hive, Santal Eclipse, Osmanthus Lacquer",
+      "when": "2026-12-31T18:30:00-08:00"
+    },
+    {
+      "unit": "fri",
+      "what": "Vanilla pair intro carousel (Smolder / Quartz); new 9:16 heroes + diptych",
+      "when": "2027-01-01T18:30:00-08:00"
+    },
+    {
+      "unit": "sat",
+      "what": "Three for the first morning: approved Lucent heroes of Rose Spark, Santal Solstice, Osmanthus Teahouse",
+      "when": "2027-01-02T10:00:00-08:00"
+    },
+    {
+      "unit": "sun",
+      "what": "Material study 04: vanilla, generic; ends on Smolder + Quartz hearts (crops of the vanilla renders)",
+      "when": "2027-01-03T18:00:00-08:00"
+    }
   ],
   "units": {
-    "mon": {"status": "todo"}, "tue": {"status": "todo"}, "wed": {"status": "todo"}, "thu": {"status": "todo"},
-    "fri": {"status": "todo"}, "sat": {"status": "todo"}, "sun": {"status": "todo"}
+    "mon": {
+      "status": "in_progress",
+      "canva_design": "DAHerEkb0PE (copy of DAHeBGRbDuo)",
+      "canva_edit": "https://www.canva.com/d/qlGnklZO-tDNKjm"
+    },
+    "tue": {
+      "status": "todo"
+    },
+    "wed": {
+      "status": "todo",
+      "notes": "Topic changed from 'Scent families' (overlaps Field guide 06's light-to-deep map) to 'Scent in the cold' (generic; no longevity promises)."
+    },
+    "thu": {
+      "status": "todo"
+    },
+    "fri": {
+      "status": "todo"
+    },
+    "sat": {
+      "status": "todo"
+    },
+    "sun": {
+      "status": "todo"
+    }
   },
   "credits_spent": 0,
   "credits_balance_start": 47571,
   "next_file_number": 21,
-  "runs": [{"started": "2026-12-24T12:52:00-08:00", "by": "scheduled task", "units_planned": ["mon","tue","wed","thu"], "units_done": []}],
+  "runs": [
+    {
+      "started": "2026-12-24T12:52:00-08:00",
+      "by": "scheduled task",
+      "units_planned": [
+        "mon",
+        "tue",
+        "wed",
+        "thu"
+      ],
+      "units_done": []
+    }
+  ],
   "alerted": false,
   "report_sent": false
 }
