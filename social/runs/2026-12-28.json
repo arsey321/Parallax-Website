@@ -80,9 +80,29 @@
       ]
     },
     "tue": {
-      "status": "in_progress",
+      "status": "done",
       "canva_design": "DAHerIg-EY0 (copy of DAHeCgAplbk)",
-      "canva_edit": "https://www.canva.com/d/9rnnxY1QFwXDiN_"
+      "canva_edit": "https://www.canva.com/d/9rnnxY1QFwXDiN_",
+      "files": [
+        "social/2026-12/p22-read-the-label-v1-01.jpg",
+        "social/2026-12/p22-read-the-label-v1-02.jpg",
+        "social/2026-12/p22-read-the-label-v1-03.jpg",
+        "social/2026-12/p22-read-the-label-v1-04.jpg",
+        "social/2026-12/p22-read-the-label-v1-05.jpg",
+        "social/2026-12/story-tue-read-the-label.jpg"
+      ],
+      "buffer_assets": [
+        "6b2d87b0b82bb738b65ed180",
+        "6b2d87b005ee39ca3ea6dc80",
+        "6b2d87b1b82bb738b65ed184",
+        "6b2d87b2af692e3df91457bf",
+        "6b2d87b3df13c6a677f01dc8",
+        "6b2d87b4af692e3df91457c1"
+      ],
+      "feed_draft": "6b2d87c2bc1a406ff0c28774",
+      "story_draft": "6b2d87c27d6a8c0c22942cc1",
+      "credits": 0,
+      "qa": "brand-system: plain sketch bottles (fir-tree sketches swapped out), no scent names, no props; label lines per LABEL format (PARALLAX / name / UMBRA|LUCENT RESERVE \u00b7 PARFUM / 1.0 FL OZ \u00b7 30 mL); body 37px, kickers 28px; page 4/5 overlap warnings are intended panels"
     },
     "wed": {
       "status": "todo",
@@ -103,7 +123,7 @@
   },
   "credits_spent": 0,
   "credits_balance_start": 47571,
-  "next_file_number": 22,
+  "next_file_number": 23,
   "runs": [
     {
       "started": "2026-12-24T12:52:00-08:00",
