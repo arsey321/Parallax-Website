@@ -50,9 +50,34 @@
   ],
   "units": {
     "mon": {
-      "status": "in_progress",
+      "status": "done",
       "canva_design": "DAHerEkb0PE (copy of DAHeBGRbDuo)",
-      "canva_edit": "https://www.canva.com/d/qlGnklZO-tDNKjm"
+      "canva_edit": "https://www.canva.com/d/qlGnklZO-tDNKjm",
+      "files": [
+        "social/2026-12/p21-nose-blind-v1-01.jpg",
+        "social/2026-12/p21-nose-blind-v1-02.jpg",
+        "social/2026-12/p21-nose-blind-v1-03.jpg",
+        "social/2026-12/p21-nose-blind-v1-04.jpg",
+        "social/2026-12/p21-nose-blind-v1-05.jpg",
+        "social/2026-12/story-mon-nose-blind.jpg"
+      ],
+      "buffer_assets": [
+        "6b2d87102b8b9c73faa2f6d1",
+        "6b2d87118797829508a83436",
+        "6b2d8712046e2402d3481dc3",
+        "6b2d8713af692e3df9145709",
+        "6b2d87142b8b9c73faa2f6d5",
+        "6b2d87148797829508a8343c"
+      ],
+      "feed_draft": "6b2d8721bc1a406ff0c26ab1",
+      "story_draft": "6b2d8721bc1a406ff0c26ceb",
+      "credits": 0,
+      "qa": "generic, no scent named, no longevity claim; diagram page dropped (5 slides); body >=37px, labels 28px",
+      "fact_sources": [
+        "https://www.scienceabc.com/humans/why-you-cant-smell-perfume-on-your-own-body-while-everyone-else-can.html (olfactory adaptation)",
+        "https://www.marieclaire.co.uk/beauty/fragrance/nose-blindness (nose blindness)",
+        "https://sage.cnpereading.com/storage/sage/journal/article/PMS/2011/PMS_2011_112_2/unzip/10.2466_24.PMS.112.2.536-538.pdf (Grosofsky et al. 2011, Perceptual and Motor Skills: coffee beans no better than air)"
+      ]
     },
     "tue": {
       "status": "todo"
@@ -76,7 +101,7 @@
   },
   "credits_spent": 0,
   "credits_balance_start": 47571,
-  "next_file_number": 21,
+  "next_file_number": 22,
   "runs": [
     {
       "started": "2026-12-24T12:52:00-08:00",
