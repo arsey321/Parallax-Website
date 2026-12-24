@@ -105,10 +105,34 @@
       "qa": "brand-system: plain sketch bottles (fir-tree sketches swapped out), no scent names, no props; label lines per LABEL format (PARALLAX / name / UMBRA|LUCENT RESERVE \u00b7 PARFUM / 1.0 FL OZ \u00b7 30 mL); body 37px, kickers 28px; page 4/5 overlap warnings are intended panels"
     },
     "wed": {
-      "status": "in_progress",
+      "status": "done",
       "notes": "Topic changed from 'Scent families' (overlaps Field guide 06's light-to-deep map) to 'Scent in the cold' (generic; no longevity promises).",
       "canva_design": "DAHerMu5E3g (copy of DAHerEkb0PE)",
-      "canva_edit": "https://www.canva.com/d/Q7HArV49uHpdZ7E"
+      "canva_edit": "https://www.canva.com/d/Q7HArV49uHpdZ7E",
+      "files": [
+        "social/2026-12/p23-scent-in-the-cold-v1-01.jpg",
+        "social/2026-12/p23-scent-in-the-cold-v1-02.jpg",
+        "social/2026-12/p23-scent-in-the-cold-v1-03.jpg",
+        "social/2026-12/p23-scent-in-the-cold-v1-04.jpg",
+        "social/2026-12/p23-scent-in-the-cold-v1-05.jpg",
+        "social/2026-12/story-wed-scent-in-the-cold.jpg"
+      ],
+      "buffer_assets": [
+        "6b2d882baf692e3df914584d",
+        "6b2d882b10687ba0fa000265",
+        "6b2d882c05ee39ca3ea6dd1d",
+        "6b2d882d046e2402d3481f12",
+        "6b2d882eaf692e3df9145850",
+        "6b2d882f05ee39ca3ea6dd1e"
+      ],
+      "feed_draft": "6b2d883c855b5306310d61fa",
+      "story_draft": "6b2d883c61e424a9f8ba65ba",
+      "credits": 0,
+      "qa": "generic, no scent named, no longevity promise; body >=37px, labels 28px",
+      "fact_sources": [
+        "https://www.voguescandinavia.com/articles/6-ways-to-make-your-perfume-last-longer-in-winter (perfumer quote: lower temperature, slower and less diffusive evaporation; wool holds scent)"
+      ],
+      "inference": "fabric-marking caution is general care advice, not from the source"
     },
     "thu": {
       "status": "todo"
@@ -125,7 +149,7 @@
   },
   "credits_spent": 0,
   "credits_balance_start": 47571,
-  "next_file_number": 23,
+  "next_file_number": 24,
   "runs": [
     {
       "started": "2026-12-24T12:52:00-08:00",
