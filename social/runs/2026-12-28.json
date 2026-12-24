@@ -105,8 +105,10 @@
       "qa": "brand-system: plain sketch bottles (fir-tree sketches swapped out), no scent names, no props; label lines per LABEL format (PARALLAX / name / UMBRA|LUCENT RESERVE \u00b7 PARFUM / 1.0 FL OZ \u00b7 30 mL); body 37px, kickers 28px; page 4/5 overlap warnings are intended panels"
     },
     "wed": {
-      "status": "todo",
-      "notes": "Topic changed from 'Scent families' (overlaps Field guide 06's light-to-deep map) to 'Scent in the cold' (generic; no longevity promises)."
+      "status": "in_progress",
+      "notes": "Topic changed from 'Scent families' (overlaps Field guide 06's light-to-deep map) to 'Scent in the cold' (generic; no longevity promises).",
+      "canva_design": "DAHerMu5E3g (copy of DAHerEkb0PE)",
+      "canva_edit": "https://www.canva.com/d/Q7HArV49uHpdZ7E"
     },
     "thu": {
       "status": "todo"
