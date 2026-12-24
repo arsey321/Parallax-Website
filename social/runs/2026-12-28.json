@@ -135,13 +135,34 @@
       "inference": "fabric-marking caution is general care advice, not from the source"
     },
     "thu": {
-      "status": "in_progress",
+      "status": "done",
       "canva_design": "DAHerZL3uEY (copy of DAHeBN8kALs pages 1,2,5)",
       "canva_edit": "https://www.canva.com/d/0ly46E6AJUOIvzC",
-      "renders": "reused approved: rose-hive-umbra.jpg MAHdA-dxrJQ (rose, honeycomb, ginger, woods); santal-eclipse-umbra.jpg MAHdAh7d1C8 (sandalwood, labdanum); osmanthus-lacquer-umbra-9x16.jpg MAHdHUHku8o (osmanthus, bergamot, incense resin)"
+      "renders": "reused approved: rose-hive-umbra.jpg MAHdA-dxrJQ (rose, honeycomb, ginger, woods); santal-eclipse-umbra.jpg MAHdAh7d1C8 (sandalwood, labdanum); osmanthus-lacquer-umbra-9x16.jpg MAHdHUHku8o (osmanthus, bergamot, incense resin)",
+      "files": [
+        "social/2026-12/p24-three-for-midnight-v1-01.jpg",
+        "social/2026-12/p24-three-for-midnight-v1-02.jpg",
+        "social/2026-12/p24-three-for-midnight-v1-03.jpg",
+        "social/2026-12/p24-three-for-midnight-v1-04.jpg",
+        "social/2026-12/p24-three-for-midnight-v1-05.jpg",
+        "social/2026-12/story-thu-three-for-midnight.jpg"
+      ],
+      "buffer_assets": [
+        "6b2d88ef046e2402d348200b",
+        "6b2d88f0046e2402d348200c",
+        "6b2d88f110687ba0fa000363",
+        "6b2d88f2b82bb738b65ed31b",
+        "6b2d88f32b8b9c73faa2f8fd",
+        "6b2d88f4046e2402d348200d"
+      ],
+      "feed_draft": "6b2d89029b795f9a8dc659d2",
+      "story_draft": "6b2d8902a2e99338950a0b91",
+      "credits": 0,
+      "qa": "props vs slide text: Eclipse sandalwood+labdanum named; Lacquer osmanthus+bergamot+incense named; Hive rose+honey(comb)+ginger+woods named (cover: caption names all). Notes match label doc rev 27. Rose Hive crop shows rose/honeycomb only at panel edges. Logo area clean (max 11). Closing title changed to 'Which one?' to clear the sketch panel. Kickers widened to 340."
     },
     "fri": {
-      "status": "todo"
+      "status": "todo",
+      "notes": "Vanilla intro. Base: copy DAHeBN8kALs (Saffron intro, same element ids as pair-intro template). Label doc rev 27 (both DRAFT): Smolder TOP Ginger \u00b7 Bergamot / HEART Vanilla \u00b7 Incense \u00b7 Tonka / BASE Smoked Woods \u00b7 Suede; Quartz TOP Frosted Bergamot / HEART Vanilla \u00b7 Iris / BASE Mineral \u00b7 White Musk. Prop plan (shared prop only vanilla pods): Smolder = vanilla pods, incense resin, tonka beans (slide line e.g. 'Vanilla, incense, tonka, smoked woods'); Quartz = vanilla pods, iris, pale mineral/quartz stone (slide line e.g. 'Frosted bergamot, vanilla, iris, mineral'); no bergamot prop on Smolder. Native 9:16 heroes + 4:5 diptych via flow PHb01kXML57yW7SLar7M, estimate_only first, generations_count 1-2 to stay well under 10k. Media folder social/2027-01/."
     },
     "sat": {
       "status": "todo"
@@ -163,9 +184,18 @@
         "wed",
         "thu"
       ],
-      "units_done": []
+      "units_done": [
+        "mon",
+        "tue",
+        "wed",
+        "thu"
+      ],
+      "ended": "2026-12-24T13:06:00-08:00",
+      "stopped_because": "per-run cap (4 units)",
+      "credits": 0
     }
   ],
   "alerted": false,
-  "report_sent": false
+  "report_sent": false,
+  "credits_balance_now": 47571
 }
