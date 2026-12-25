@@ -102,7 +102,7 @@
       "feed_draft": "6b2d87c2bc1a406ff0c28774",
       "story_draft": "6b2d87c27d6a8c0c22942cc1",
       "credits": 0,
-      "qa": "brand-system: plain sketch bottles (fir-tree sketches swapped out), no scent names, no props; label lines per LABEL format (PARALLAX / name / UMBRA|LUCENT RESERVE \u00b7 PARFUM / 1.0 FL OZ \u00b7 30 mL); body 37px, kickers 28px; page 4/5 overlap warnings are intended panels"
+      "qa": "brand-system: plain sketch bottles (fir-tree sketches swapped out), no scent names, no props; label lines per LABEL format (PARALLAX / name / UMBRA|LUCENT RESERVE · PARFUM / 1.0 FL OZ · 30 mL); body 37px, kickers 28px; page 4/5 overlap warnings are intended panels"
     },
     "wed": {
       "status": "done",
@@ -161,8 +161,8 @@
       "qa": "props vs slide text: Eclipse sandalwood+labdanum named; Lacquer osmanthus+bergamot+incense named; Hive rose+honey(comb)+ginger+woods named (cover: caption names all). Notes match label doc rev 27. Rose Hive crop shows rose/honeycomb only at panel edges. Logo area clean (max 11). Closing title changed to 'Which one?' to clear the sketch panel. Kickers widened to 340."
     },
     "fri": {
-      "status": "todo",
-      "notes": "Vanilla intro. Base: copy DAHeBN8kALs (Saffron intro, same element ids as pair-intro template). Label doc rev 27 (both DRAFT): Smolder TOP Ginger \u00b7 Bergamot / HEART Vanilla \u00b7 Incense \u00b7 Tonka / BASE Smoked Woods \u00b7 Suede; Quartz TOP Frosted Bergamot / HEART Vanilla \u00b7 Iris / BASE Mineral \u00b7 White Musk. Prop plan (shared prop only vanilla pods): Smolder = vanilla pods, incense resin, tonka beans (slide line e.g. 'Vanilla, incense, tonka, smoked woods'); Quartz = vanilla pods, iris, pale mineral/quartz stone (slide line e.g. 'Frosted bergamot, vanilla, iris, mineral'); no bergamot prop on Smolder. Native 9:16 heroes + 4:5 diptych via flow PHb01kXML57yW7SLar7M, estimate_only first, generations_count 1-2 to stay well under 10k. Media folder social/2027-01/."
+      "status": "in_progress",
+      "notes": "Vanilla intro. Base: copy DAHeBN8kALs (Saffron intro, same element ids as pair-intro template). Label doc rev 27 (both DRAFT): Smolder TOP Ginger · Bergamot / HEART Vanilla · Incense · Tonka / BASE Smoked Woods · Suede; Quartz TOP Frosted Bergamot / HEART Vanilla · Iris / BASE Mineral · White Musk. Prop plan (shared prop only vanilla pods): Smolder = vanilla pods, incense resin, tonka beans (slide line e.g. 'Vanilla, incense, tonka, smoked woods'); Quartz = vanilla pods, iris, pale mineral/quartz stone (slide line e.g. 'Frosted bergamot, vanilla, iris, mineral'); no bergamot prop on Smolder. Native 9:16 heroes + 4:5 diptych via flow PHb01kXML57yW7SLar7M, estimate_only first, generations_count 1-2 to stay well under 10k. Media folder social/2027-01/."
     },
     "sat": {
       "status": "todo"
@@ -193,9 +193,21 @@
       "ended": "2026-12-24T13:06:00-08:00",
       "stopped_because": "per-run cap (4 units)",
       "credits": 0
+    },
+    {
+      "started": "2026-12-24T18:52:00-08:00",
+      "by": "scheduled task",
+      "units_planned": [
+        "fri",
+        "sat",
+        "sun"
+      ],
+      "units_done": []
     }
   ],
   "alerted": false,
   "report_sent": false,
-  "credits_balance_now": 47571
+  "credits_balance_now": 40268,
+  "buffer_check_run2": "2026-12-24 18:55 PT: all 8 Mon-Thu posts found in Buffer; they now show status 'scheduled' (not draft), so they were approved/scheduled in Buffer after run 1",
+  "credits_note": "balance fell 47,571 -> 40,268 between runs; spent outside this weekly task (likely ad work), not counted in this week's social budget"
 }
