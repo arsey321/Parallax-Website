@@ -162,7 +162,22 @@
     },
     "fri": {
       "status": "in_progress",
-      "notes": "Vanilla intro. Base: copy DAHeBN8kALs (Saffron intro, same element ids as pair-intro template). Label doc rev 27 (both DRAFT): Smolder TOP Ginger · Bergamot / HEART Vanilla · Incense · Tonka / BASE Smoked Woods · Suede; Quartz TOP Frosted Bergamot / HEART Vanilla · Iris / BASE Mineral · White Musk. Prop plan (shared prop only vanilla pods): Smolder = vanilla pods, incense resin, tonka beans (slide line e.g. 'Vanilla, incense, tonka, smoked woods'); Quartz = vanilla pods, iris, pale mineral/quartz stone (slide line e.g. 'Frosted bergamot, vanilla, iris, mineral'); no bergamot prop on Smolder. Native 9:16 heroes + 4:5 diptych via flow PHb01kXML57yW7SLar7M, estimate_only first, generations_count 1-2 to stay well under 10k. Media folder social/2027-01/."
+      "notes": "Vanilla intro. Base: copy DAHeBN8kALs (Saffron intro, same element ids as pair-intro template). Label doc rev 27 (both DRAFT): Smolder TOP Ginger · Bergamot / HEART Vanilla · Incense · Tonka / BASE Smoked Woods · Suede; Quartz TOP Frosted Bergamot / HEART Vanilla · Iris / BASE Mineral · White Musk. Prop plan (shared prop only vanilla pods): Smolder = vanilla pods, incense resin, tonka beans (slide line e.g. 'Vanilla, incense, tonka, smoked woods'); Quartz = vanilla pods, iris, pale mineral/quartz stone (slide line e.g. 'Frosted bergamot, vanilla, iris, mineral'); no bergamot prop on Smolder. Native 9:16 heroes + 4:5 diptych via flow PHb01kXML57yW7SLar7M, estimate_only first, generations_count 1-2 to stay well under 10k. Media folder social/2027-01/.",
+      "eleven_nodes": {
+        "smolder_hero": "9rgJI0qUIqaw9OTBquKM",
+        "quartz_hero": "32Ptc8KI1BG0KJJq8lDv",
+        "diptych": "xd19D4JnwQaCh2Bce7qe"
+      },
+      "eleven_sessions": [
+        "Cwqxs5ct9FWtlJF3joHR",
+        "vu7Kxq9qPBmAdlTl09XC",
+        "JDBiVYpOwD71Iaa9nbxO",
+        "hrb3PFXVkqOFHWiwGxF5",
+        "4TNl8SF6yMB0ehI6IiZQ",
+        "OrGVsXoWvnQm3CRVl5GD"
+      ],
+      "credits": 1992,
+      "credits_estimate": 3982
     },
     "sat": {
       "status": "todo"
@@ -171,7 +186,7 @@
       "status": "todo"
     }
   },
-  "credits_spent": 0,
+  "credits_spent": 1992,
   "credits_balance_start": 47571,
   "next_file_number": 24,
   "runs": [
