@@ -1,6 +1,6 @@
 {
   "scope": "week of 2026-12-28",
-  "status": "in_progress",
+  "status": "complete",
   "plan_basis": "State doc has no plan for this week. Planned per parallax-instagram-week: Vanilla is next in the cadence ('Vanilla and Patchouli Aurora (January)'), so the Vanilla intro goes on Fri Jan 1 and a generic vanilla study follows on Sun Jan 3. Other days use approved renders and generic education (0 credits). Unattended; Arsey reviews drafts.",
   "buffer_check": "2026-12-24 12:55 PT: no feed or story posts exist for Dec 28 - Jan 3",
   "label_doc_rev": 27,
@@ -247,7 +247,7 @@
       "qa": "slides 2-4 switched to the light paper theme (ink mark MAHdB-5G4Qs, light rule MAHdAa-Ltas, ink text). Props vs slide text: Spark names pink pepper, bergamot, green apple, rose (all four props); Solstice names orange peel, sandalwood, iris (+ white musk); Teahouse names peach, osmanthus, tea (+ white musk). Cover props named in caption. No pink pepper on Solstice. Notes match label doc rev 27 (Solstice and Teahouse marked draft). Body 34 px, kickers 28 px."
     },
     "sun": {
-      "status": "in_progress",
+      "status": "done",
       "canva_design": "DAHes38CZfc (copy of DAHeCsyQCac)",
       "canva_edit": "https://www.canva.com/d/8NztSnYGeSCrjxi",
       "eleven_nodes": {
@@ -263,7 +263,37 @@
         "Zfljmzh54UWYZ4mO1Prl"
       ],
       "credits": 352,
-      "note_images": "crops of the vanilla heroes would have shown tonka/incense/iris/quartz or the bottle on slides that name only vanilla, so two bottle-free vanilla pod close-ups were generated instead (352 credits)"
+      "note_images": "crops of the vanilla heroes would have shown tonka/incense/iris/quartz or the bottle on slides that name only vanilla, so two bottle-free vanilla pod close-ups were generated instead (352 credits)",
+      "files": [
+        "social/2027-01/p27-vanilla-study-v1-01.jpg",
+        "social/2027-01/p27-vanilla-study-v1-02.jpg",
+        "social/2027-01/p27-vanilla-study-v1-03.jpg",
+        "social/2027-01/p27-vanilla-study-v1-04.jpg",
+        "social/2027-01/p27-vanilla-study-v1-05.jpg",
+        "social/2027-01/story-sun-vanilla.jpg",
+        "social/2027-01/vanilla-pods-charred-wood.jpg",
+        "social/2027-01/vanilla-pods-limestone.jpg"
+      ],
+      "canva_assets": {
+        "dark_pods": "MAHesycR3_Q",
+        "light_pods": "MAHes9Twdds"
+      },
+      "buffer_assets": [
+        "6b2ddf991d8c8e1d2d300f2f",
+        "6b2ddf9aba3fcb910bbb4bf6",
+        "6b2ddf9b514d5c2662e29c40",
+        "6b2ddf9b37cd741979658376",
+        "6b2ddf9c1d8c8e1d2d300f31",
+        "6b2ddf9d7a06cb8c397f5b18"
+      ],
+      "feed_draft": "6b2ddfadb153ef714d007f35",
+      "story_draft": "6b2ddfad9150bd720a15d85d",
+      "qa": "generic material study; images show vanilla pods only (named on every photo slide); our-take hearts match label doc rev 27 (Smolder Vanilla · Incense · Tonka; Quartz Vanilla · Iris). Specimen card labels 26 px (template precedent). Never says how we build ours.",
+      "fact_sources": [
+        "https://www.smithsonianmag.com/science-nature/bittersweet-story-vanilla-180962757/ (blooms one morning; Edmond Albius hand pollination; aromas appear only after curing; ~1 year whole process; Madagascar 60-80%; vanillin one of up to 250 compounds)",
+        "https://ask.ifas.ufl.edu/publication/EP656 (flowers receptive 6-7 hours; commercial hand pollination; curing turns glucovanillin into vanillin; V. planifolia)"
+      ],
+      "inference": "Orchidaceae family and Mexico as a growing origin are standard botany, not quoted from the two sources; the smell description (sweet, creamy, warm, wood, dried fruit, smoke) is a general perfumery description, unsourced; 'Bloom: one day' on the specimen card rounds the sources' 'one morning' / '6-7 hours'"
     }
   },
   "credits_spent": 2344,
@@ -299,13 +329,16 @@
       ],
       "units_done": [
         "fri",
-        "sat"
-      ]
+        "sat",
+        "sun"
+      ],
+      "ended": "2026-12-24T19:16:00-08:00",
+      "credits": 2344
     }
   ],
   "alerted": false,
   "report_sent": false,
-  "credits_balance_now": 40268,
+  "credits_balance_now": 37924,
   "buffer_check_run2": "2026-12-24 18:55 PT: all 8 Mon-Thu posts found in Buffer; they now show status 'scheduled' (not draft), so they were approved/scheduled in Buffer after run 1",
   "credits_note": "balance fell 47,571 -> 40,268 between runs; spent outside this weekly task (likely ad work), not counted in this week's social budget"
 }
