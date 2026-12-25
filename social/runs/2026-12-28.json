@@ -177,7 +177,29 @@
         "OrGVsXoWvnQm3CRVl5GD"
       ],
       "credits": 1992,
-      "credits_estimate": 3982
+      "credits_estimate": 3982,
+      "generations_picked": {
+        "smolder": "kS5i7luuhdIxPRR7Uzwe",
+        "quartz": "Ou5SZ0wQhn910iqO90Wl (blue cast on 2nd A of PARALLAX and z of Quartz neutralised in post, letters unchanged)",
+        "diptych": "dATUw7KdmZBxgOu38znP"
+      },
+      "generations_rejected": {
+        "RwMYv6r1JClNfZrIsZ5U": "spare Smolder take",
+        "RPhYSPNth9vUDY8gFZTU": "Quartz: blue A, props at panel edges",
+        "opYqNrGXMEg2MGBmHKns": "diptych: bottles off-centre"
+      },
+      "renders": [
+        "social/2027-01/vanilla-smolder-umbra-9x16.jpg",
+        "social/2027-01/vanilla-quartz-lucent-9x16.jpg",
+        "social/2027-01/vanilla-smolder-quartz-diptych.jpg"
+      ],
+      "canva_assets": {
+        "smolder": "MAHeshfBaq0",
+        "quartz": "MAHesllUp2M",
+        "diptych": "MAHesp2S3g8"
+      },
+      "canva_design": "DAHesjt7eCM (copy of DAHeBN8kALs)",
+      "canva_edit": "https://www.canva.com/d/uWQx65HVnOVJh5P"
     },
     "sat": {
       "status": "todo"
