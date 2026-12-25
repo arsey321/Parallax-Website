@@ -161,7 +161,7 @@
       "qa": "props vs slide text: Eclipse sandalwood+labdanum named; Lacquer osmanthus+bergamot+incense named; Hive rose+honey(comb)+ginger+woods named (cover: caption names all). Notes match label doc rev 27. Rose Hive crop shows rose/honeycomb only at panel edges. Logo area clean (max 11). Closing title changed to 'Which one?' to clear the sketch panel. Kickers widened to 340."
     },
     "fri": {
-      "status": "in_progress",
+      "status": "done",
       "notes": "Vanilla intro. Base: copy DAHeBN8kALs (Saffron intro, same element ids as pair-intro template). Label doc rev 27 (both DRAFT): Smolder TOP Ginger · Bergamot / HEART Vanilla · Incense · Tonka / BASE Smoked Woods · Suede; Quartz TOP Frosted Bergamot / HEART Vanilla · Iris / BASE Mineral · White Musk. Prop plan (shared prop only vanilla pods): Smolder = vanilla pods, incense resin, tonka beans (slide line e.g. 'Vanilla, incense, tonka, smoked woods'); Quartz = vanilla pods, iris, pale mineral/quartz stone (slide line e.g. 'Frosted bergamot, vanilla, iris, mineral'); no bergamot prop on Smolder. Native 9:16 heroes + 4:5 diptych via flow PHb01kXML57yW7SLar7M, estimate_only first, generations_count 1-2 to stay well under 10k. Media folder social/2027-01/.",
       "eleven_nodes": {
         "smolder_hero": "9rgJI0qUIqaw9OTBquKM",
@@ -199,7 +199,26 @@
         "diptych": "MAHesp2S3g8"
       },
       "canva_design": "DAHesjt7eCM (copy of DAHeBN8kALs)",
-      "canva_edit": "https://www.canva.com/d/uWQx65HVnOVJh5P"
+      "canva_edit": "https://www.canva.com/d/uWQx65HVnOVJh5P",
+      "files": [
+        "social/2027-01/p25-vanilla-pair-v1-01.jpg",
+        "social/2027-01/p25-vanilla-pair-v1-02.jpg",
+        "social/2027-01/p25-vanilla-pair-v1-03.jpg",
+        "social/2027-01/p25-vanilla-pair-v1-04.jpg",
+        "social/2027-01/p25-vanilla-pair-v1-05.jpg",
+        "social/2027-01/story-fri-vanilla.jpg"
+      ],
+      "buffer_assets": [
+        "6b2ddc72514d5c2662e29944",
+        "6b2ddc736744d51de7447190",
+        "6b2ddc747a06cb8c397f5817",
+        "6b2ddc75ba3fcb910bbb48eb",
+        "6b2ddc76ba3fcb910bbb48ed",
+        "6b2ddc761f019993af9559e7"
+      ],
+      "feed_draft": "6b2ddc862b0a871074a67b27",
+      "story_draft": "6b2ddc862b0a871074a67b29",
+      "qa": "notes vs label doc rev 27 (both DRAFT) word for word: table Ginger/Bergamot, Vanilla/Incense/Tonka, Smoked Woods/Suede; Frosted Bergamot, Vanilla/Iris, Mineral/White Musk. Props vs slide text: Smolder slide names vanilla, incense, tonka, smoked woods (props vanilla pods, tonka, incense resin on charred wood); Quartz slide names frosted bergamot, vanilla, iris, mineral (props vanilla pod, iris, quartz crystal); cover props (pods, tonka | pod, quartz) all named in caption; only vanilla shared. Labels read letter by letter at full res. 'Frosted Bergamot' table cell auto-shrunk to 26 px to stay on one line (below the 28 px label rule; precedent: osmanthus specimen card 26 px). Body 34 px, kickers 28 px. Logo unchanged from template."
     },
     "sat": {
       "status": "todo"
@@ -210,7 +229,7 @@
   },
   "credits_spent": 1992,
   "credits_balance_start": 47571,
-  "next_file_number": 24,
+  "next_file_number": 26,
   "runs": [
     {
       "started": "2026-12-24T12:52:00-08:00",
@@ -239,7 +258,9 @@
         "sat",
         "sun"
       ],
-      "units_done": []
+      "units_done": [
+        "fri"
+      ]
     }
   ],
   "alerted": false,
