@@ -249,10 +249,24 @@
     "sun": {
       "status": "in_progress",
       "canva_design": "DAHes38CZfc (copy of DAHeCsyQCac)",
-      "canva_edit": "https://www.canva.com/d/8NztSnYGeSCrjxi"
+      "canva_edit": "https://www.canva.com/d/8NztSnYGeSCrjxi",
+      "eleven_nodes": {
+        "dark_pods": "G5a439Cypjprjt45aADg",
+        "light_pods": "4g1cH5tVeMV1k91N3heO"
+      },
+      "eleven_sessions": [
+        "mgLzHa5HNSBSxQgXJ2rt",
+        "0pgjQwJas1ENvFVQMME4"
+      ],
+      "generations": [
+        "uxlwpQyxO4pY9QtBWi1E",
+        "Zfljmzh54UWYZ4mO1Prl"
+      ],
+      "credits": 352,
+      "note_images": "crops of the vanilla heroes would have shown tonka/incense/iris/quartz or the bottle on slides that name only vanilla, so two bottle-free vanilla pod close-ups were generated instead (352 credits)"
     }
   },
-  "credits_spent": 1992,
+  "credits_spent": 2344,
   "credits_balance_start": 47571,
   "next_file_number": 26,
   "runs": [
