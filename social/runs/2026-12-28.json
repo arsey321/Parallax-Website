@@ -337,7 +337,7 @@
     }
   ],
   "alerted": false,
-  "report_sent": false,
+  "report_sent": true,
   "credits_balance_now": 37924,
   "buffer_check_run2": "2026-12-24 18:55 PT: all 8 Mon-Thu posts found in Buffer; they now show status 'scheduled' (not draft), so they were approved/scheduled in Buffer after run 1",
   "credits_note": "balance fell 47,571 -> 40,268 between runs; spent outside this weekly task (likely ad work), not counted in this week's social budget"
