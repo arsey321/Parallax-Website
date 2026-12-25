@@ -221,9 +221,30 @@
       "qa": "notes vs label doc rev 27 (both DRAFT) word for word: table Ginger/Bergamot, Vanilla/Incense/Tonka, Smoked Woods/Suede; Frosted Bergamot, Vanilla/Iris, Mineral/White Musk. Props vs slide text: Smolder slide names vanilla, incense, tonka, smoked woods (props vanilla pods, tonka, incense resin on charred wood); Quartz slide names frosted bergamot, vanilla, iris, mineral (props vanilla pod, iris, quartz crystal); cover props (pods, tonka | pod, quartz) all named in caption; only vanilla shared. Labels read letter by letter at full res. 'Frosted Bergamot' table cell auto-shrunk to 26 px to stay on one line (below the 28 px label rule; precedent: osmanthus specimen card 26 px). Body 34 px, kickers 28 px. Logo unchanged from template."
     },
     "sat": {
-      "status": "in_progress",
+      "status": "done",
       "canva_design": "DAHes-VTykQ (copy of DAHerZL3uEY)",
-      "canva_edit": "https://www.canva.com/d/ouIde004c572jGo"
+      "canva_edit": "https://www.canva.com/d/ouIde004c572jGo",
+      "renders": "reused approved Lucent heroes: santal-solstice-lucent-v2.jpg MAHdAypmM3E (cover; orange peel, sandalwood, iris), rose-spark-lucent-wet.jpg MAHdAkebUvI (rose, green apple, bergamot, pink pepper), santal-solstice-lucent-v2-9x16.jpg newly imported to Canva as MAHes3y46yU, osmanthus-teahouse-lucent-9x16.jpg MAHdHSPt9n0 (osmanthus, peach, tea leaves)",
+      "files": [
+        "social/2027-01/p26-first-morning-v1-01.jpg",
+        "social/2027-01/p26-first-morning-v1-02.jpg",
+        "social/2027-01/p26-first-morning-v1-03.jpg",
+        "social/2027-01/p26-first-morning-v1-04.jpg",
+        "social/2027-01/p26-first-morning-v1-05.jpg",
+        "social/2027-01/story-sat-first-morning.jpg"
+      ],
+      "buffer_assets": [
+        "6b2ddd2537cd741979658131",
+        "6b2ddd26ba3fcb910bbb49b5",
+        "6b2ddd267a06cb8c397f58e0",
+        "6b2ddd27c7a957245201ae67",
+        "6b2ddd28514d5c2662e29a10",
+        "6b2ddd29c7a957245201ae6a"
+      ],
+      "feed_draft": "6b2ddd381444d0e1aa208c9c",
+      "story_draft": "6b2ddd382b0a871074a6b3f9",
+      "credits": 0,
+      "qa": "slides 2-4 switched to the light paper theme (ink mark MAHdB-5G4Qs, light rule MAHdAa-Ltas, ink text). Props vs slide text: Spark names pink pepper, bergamot, green apple, rose (all four props); Solstice names orange peel, sandalwood, iris (+ white musk); Teahouse names peach, osmanthus, tea (+ white musk). Cover props named in caption. No pink pepper on Solstice. Notes match label doc rev 27 (Solstice and Teahouse marked draft). Body 34 px, kickers 28 px."
     },
     "sun": {
       "status": "todo"
@@ -261,7 +282,8 @@
         "sun"
       ],
       "units_done": [
-        "fri"
+        "fri",
+        "sat"
       ]
     }
   ],
