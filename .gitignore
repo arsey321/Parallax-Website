@@ -16,3 +16,6 @@ npm-debug.log*
 
 # Dependency dirs (in case anything is added later)
 node_modules/
+
+# Cloudflare local runtime
+.wrangler/

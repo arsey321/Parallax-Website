@@ -1,0 +1,9 @@
+{
+  // Cloudflare: serves the static site and runs worker/ for /api/*.
+  "name": "parallax-website",
+  "main": "worker/index.js",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": ".", "run_worker_first": ["/api/*"] },
+  // demo = made-up stock and price, takes no money. See README, "Discovery set store".
+  "vars": { "STORE_MODE": "demo" }
+}

@@ -1,0 +1,6 @@
+.*
+*.md
+CNAME
+node_modules
+worker
+wrangler.jsonc

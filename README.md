@@ -11,6 +11,10 @@ A static, single-page brochure site for Parallax Parfums, a niche fragrance hous
 | `styles.css` | Global styling and dual-theme token system (`[data-mode="lucent"]` / `[data-mode="umbra"]`). |
 | `story.css` | Page-specific styling for `story.html`. Layered on top of `styles.css`. |
 | `script.js` | Mode toggle (with `localStorage` persistence), parallax scroll, scroll-triggered reveals, faux-coordinate readout. Shared by both pages. |
+| `discovery-set.html` / `.css` / `.js` | Discovery set page: choose six scents, then pay on Square. Not linked or indexed yet. |
+| `discovery-set-thanks.html` | Where customers land after paying. |
+| `worker/` | The store API (stock, checkout, paid-order checks). Runs on Cloudflare Workers. |
+| `wrangler.jsonc`, `.assetsignore` | Cloudflare hosting config, and the files it must not publish. |
 | `BRIEF.md` | The original design & development brief from the client, kept for reference. |
 
 ## How to view
@@ -35,7 +39,35 @@ The two reserves inside the Collections section use *locally scoped* tokens so t
 - **Single page, anchored sections.** A brochure site that loads instantly on mobile (per the brief — visitors are likely standing at a farmers market). No router, no SPA framework. All five required sections (Home, Story, Collections, Events, Newsletter) live in `index.html`.
 - **Parallax is GPU-only.** `transform: translate3d` driven by a `requestAnimationFrame`-throttled scroll listener. Skips elements out of viewport. Honors `prefers-reduced-motion`.
 - **Local SEO.** `<title>`, meta description, keywords, and a `LocalBusiness` JSON-LD block all reference Santa Clara and the Bay Area. The footer also surfaces coordinates.
-- **"Where to Experience" CTAs** on every fragrance anchor to `#events` per the brief — no "Add to Cart" buttons anywhere.
+- **"Where to Experience" CTAs** on every fragrance anchor to `#events` per the brief — no "Add to Cart" buttons. The one page that sells is `discovery-set.html`.
+
+## Discovery set store
+
+Customers choose six different 2 mL vials. Square holds the stock and takes the payment; the site only shows what is left and sends the customer to Square's checkout.
+
+**Rules**, all in `worker/scents.js`: six per set, no duplicates, sold out at 2 vials left (`SOLD_OUT_AT`), ships to the lower 48 plus DC. To release a scent, delete its `comingSoon` line; to add one, add a row.
+
+**In Square**, items are matched by SKU:
+- `DISCOVERY-SET`: the set, with a fixed price that includes shipping. Changing the price in Square changes the site.
+- `2ML-ROSE-HIVE`, `2ML-ROSE-SPARK`, and so on: one per scent, with stock tracking on. A vial that is missing or untracked shows as sold out.
+
+**Settings** (Cloudflare; keys go in as secrets, never in this repo):
+
+| Name | Value |
+| --- | --- |
+| `STORE_MODE` | `demo` (made-up stock, no money), `sandbox` (Square's test system) or `production` |
+| `SQUARE_ACCESS_TOKEN` | Secret, from the Square developer dashboard |
+| `SQUARE_LOCATION_ID` | The Square location that holds the vials |
+| `SQUARE_WEBHOOK_KEY` | Secret. Signs `payment.updated` notifications sent to `/api/square-webhook` |
+| `CA_TAX_PERCENT` | Optional, e.g. `9.75`. Adds sales tax to California orders |
+
+If anything is missing or misspelled, the page says the set isn't available and takes no orders.
+
+**Still to confirm in Square's sandbox**, since so far it has only run against a stand-in: the $0 vial lines are accepted and lower stock, the ship-to address comes back as a two-letter state, and the HOLD note can be written to a paid order.
+
+**Run it:** `npx wrangler dev` &nbsp; **Test it:** `node --test worker/test/*.test.js`
+
+**At launch:** remove the `noindex` line from `discovery-set.html`, add the page to `sitemap.xml` and the nav, and update the "There is no shipping" wording on the homepage and the "exclusively in person" wording on the Story page. GitHub Pages can't run the store API and doesn't allow online stores, so the domain must point to Cloudflare first.
 
 ## Migration path to Shopify (Catalogue Mode)
 
