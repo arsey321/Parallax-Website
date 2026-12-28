@@ -41,14 +41,13 @@
 .pick__closed { padding: 48px 24px 120px; text-align: center; font-size: 17px; }
 .pick__closed a { border-bottom: 1px solid var(--accent); }
 
-/* Fills keep 3:1 or better against their own background (WCAG 1.4.11). */
-.pick__head--umbra, .tile--umbra, .slot--umbra {
+.pick__head--umbra, .tile--umbra {
   --t-bg: #0d0a08; --t-on: #2a1a0f; --t-ink: #ede4d2; --t-soft: #a89881;
-  --t-line: rgba(237,228,210,0.14); --t-liquid: #b87333;
+  --t-line: rgba(237,228,210,0.14); --t-liquid: var(--umbra-liquid);
 }
-.pick__head--lucent, .tile--lucent, .slot--lucent {
+.pick__head--lucent, .tile--lucent {
   --t-bg: #f4f1ea; --t-on: #e2dac8; --t-ink: #1a1814; --t-soft: #50483a;
-  --t-line: rgba(26,24,20,0.14); --t-liquid: #8a6d3b;
+  --t-line: rgba(26,24,20,0.14); --t-liquid: var(--lucent-liquid);
 }
 .pick__head, .tile { background: var(--t-bg); color: var(--t-ink); }
 
@@ -83,11 +82,15 @@
 .tile.is-sold .tile__name { text-decoration: line-through; text-decoration-thickness: 1px; }
 
 /* ---------- Vial ---------- */
+/* One liquid is deep and the other pale (3.6:1 apart), so the two never differ by
+   hue alone. Chosen vials also get a solid cap; empty ones are only outlines. */
+.set-page { --umbra-liquid: #a8622a; --lucent-liquid: #f0dfb4; }
 .vial { flex: none; width: 27px; height: 72px; color: var(--t-ink, var(--ink)); }
 .vial__glass { fill: none; stroke: currentColor; stroke-width: 1; opacity: 0.6; }
-.vial__cap { fill: currentColor; opacity: 0.8; }
+.vial__cap { fill: currentColor; fill-opacity: 0; stroke: currentColor; stroke-width: 1; opacity: 0.6; transition: fill-opacity 300ms, opacity 300ms; }
+.tile :checked ~ .vial .vial__cap, .vial.is-full .vial__cap { fill-opacity: 1; opacity: 0.85; }
 .vial__liquid {
-  fill: var(--t-liquid, #b87333);
+  fill: var(--t-liquid, var(--umbra-liquid));
   transform: scaleY(0); transform-origin: 50% 60px;
   transition: transform 500ms cubic-bezier(0.3, 0, 0.2, 1);
 }
@@ -153,12 +156,10 @@
   transition: transform 350ms cubic-bezier(0.3, 0, 0.2, 1), visibility 350ms;
 }
 .tray.is-away { transform: translateY(100%); visibility: hidden; }
-.tray__slots { display: flex; gap: 4px; }
-/* Each chosen vial sits on its own reserve's colour, like the columns above, so
-   Umbra and Lucent differ by light and dark and never by hue alone. */
-.slot { padding: 5px 8px; border: 1px solid transparent; }
-.slot--umbra, .slot--lucent { background: var(--t-bg); color: var(--t-ink); border-color: var(--accent); }
-.tray .vial { width: 17px; height: 45px; }
+.tray__slots { display: flex; gap: 10px; }
+.tray .vial--lucent { --t-liquid: var(--lucent-liquid); }
+.tray .vial { width: 20px; height: 53px; }
+.tray .vial__glass, .tray .vial__cap { stroke-width: 1.4; opacity: 0.75; }
 .tray__text { flex: 1; font-size: 16px; line-height: 1.35; }
 .tray__status { font-weight: 500; }
 .tray__mix { font-size: 14px; color: var(--ink-soft); }
@@ -181,14 +182,17 @@
   .tile__name { font-size: 24px; line-height: 1.05; }
   .tile__feel { font-size: 14px; line-height: 1.45; }
   .tile .vial { width: 19px; height: 50px; }
-  .tray { gap: 14px; padding-left: 16px; padding-right: 16px; }
-  .tray { flex-wrap: wrap; gap: 6px 14px; }
-  .tray__slots { flex: 1 0 100%; gap: 3px; }
-  .slot { padding: 3px 6px; }
+  .tray { gap: 12px; padding-left: 16px; padding-right: 16px; }
+  .tray__slots { gap: 4px; }
   .tray .vial { width: 13px; height: 35px; }
   .tray__text { font-size: 15px; }
   .tray__go { padding: 0 16px; font-size: 15px; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .vial__liquid, .tile, .tray { transition: none; }
+  .vial__liquid, .vial__cap, .tile, .tray { transition: none; }
+}
+
+@media (max-width: 389px) {
+  .tray { flex-wrap: wrap; gap: 8px 14px; }
+  .tray__slots { flex: 1 0 100%; }
 }

@@ -93,13 +93,10 @@
     }
 
     $('slots').replaceChildren(...Array.from({ length: store.setSize }, (_, i) => {
-      const slot = document.createElement('span');
       const vial = vialTemplate.cloneNode(true);
       const scent = store.scents.find((s) => s.id === picks[i]);
-      slot.className = 'slot' + (scent ? ' slot--' + scent.reserve : '');
-      if (scent) vial.classList.add('is-full');
-      slot.append(vial);
-      return slot;
+      if (scent) vial.classList.add('is-full', 'vial--' + scent.reserve);
+      return vial;
     }));
 
     $('orderList').replaceChildren(...picks.map((id) => {
