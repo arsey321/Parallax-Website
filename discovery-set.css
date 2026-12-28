@@ -41,13 +41,14 @@
 .pick__closed { padding: 48px 24px 120px; text-align: center; font-size: 17px; }
 .pick__closed a { border-bottom: 1px solid var(--accent); }
 
-.pick__head--umbra, .tile--umbra {
+/* Fills keep 3:1 or better against their own background (WCAG 1.4.11). */
+.pick__head--umbra, .tile--umbra, .slot--umbra {
   --t-bg: #0d0a08; --t-on: #2a1a0f; --t-ink: #ede4d2; --t-soft: #a89881;
   --t-line: rgba(237,228,210,0.14); --t-liquid: #b87333;
 }
-.pick__head--lucent, .tile--lucent {
+.pick__head--lucent, .tile--lucent, .slot--lucent {
   --t-bg: #f4f1ea; --t-on: #e2dac8; --t-ink: #1a1814; --t-soft: #50483a;
-  --t-line: rgba(26,24,20,0.14); --t-liquid: #b9a47c;
+  --t-line: rgba(26,24,20,0.14); --t-liquid: #8a6d3b;
 }
 .pick__head, .tile { background: var(--t-bg); color: var(--t-ink); }
 
@@ -71,7 +72,9 @@
 .tile__status:empty, .tile__heart:empty, .tile__rating:empty { display: none; }
 .tile__status { font-size: 14px; font-weight: 600; }
 .tile:has(:checked) { background: var(--t-on); }
-.tile:has(:focus-visible) { outline: 2px solid var(--t-liquid); outline-offset: -4px; }
+.tile:has(:focus-visible) { outline: 2px solid var(--t-ink); outline-offset: -4px; }
+/* Keep a scent reached by keyboard clear of the nav and the tray. */
+.tile input { scroll-margin: 200px 0; }
 @media (hover: hover) { .tile:has(:enabled):hover { background: var(--t-on); } }
 
 .tile.is-off { cursor: default; }
@@ -150,10 +153,16 @@
   transition: transform 350ms cubic-bezier(0.3, 0, 0.2, 1), visibility 350ms;
 }
 .tray.is-away { transform: translateY(100%); visibility: hidden; }
-.tray__slots { display: flex; gap: 8px; }
+.tray__slots { display: flex; gap: 4px; }
+/* Each chosen vial sits on its own reserve's colour, like the columns above, so
+   Umbra and Lucent differ by light and dark and never by hue alone. */
+.slot { padding: 5px 8px; border: 1px solid transparent; }
+.slot--umbra, .slot--lucent { background: var(--t-bg); color: var(--t-ink); border-color: var(--accent); }
 .tray .vial { width: 17px; height: 45px; }
-.tray .vial--lucent { --t-liquid: #b9a47c; }
-.tray__status { flex: 1; font-size: 16px; font-weight: 500; line-height: 1.35; }
+.tray__text { flex: 1; font-size: 16px; line-height: 1.35; }
+.tray__status { font-weight: 500; }
+.tray__mix { font-size: 14px; color: var(--ink-soft); }
+.tray__mix:empty { display: none; }
 .tray__go { flex: none; display: flex; align-items: center; min-height: 48px; padding: 0 28px; }
 
 @media (max-width: 1000px) {
@@ -173,9 +182,11 @@
   .tile__feel { font-size: 14px; line-height: 1.45; }
   .tile .vial { width: 19px; height: 50px; }
   .tray { gap: 14px; padding-left: 16px; padding-right: 16px; }
-  .tray__slots { gap: 4px; }
+  .tray { flex-wrap: wrap; gap: 6px 14px; }
+  .tray__slots { flex: 1 0 100%; gap: 3px; }
+  .slot { padding: 3px 6px; }
   .tray .vial { width: 13px; height: 35px; }
-  .tray__status { font-size: 14px; }
+  .tray__text { font-size: 15px; }
   .tray__go { padding: 0 16px; font-size: 15px; }
 }
 @media (prefers-reduced-motion: reduce) {

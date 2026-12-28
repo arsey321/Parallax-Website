@@ -75,7 +75,7 @@
       b.type = 'button';
       b.disabled = !n;
       b.setAttribute('aria-pressed', stars === value);
-      b.setAttribute('aria-label', `${plural(value, 'star')}: ${plural(n, 'review')}`);
+      b.lastChild.append(el('span', 'visually-hidden', n === 1 ? ' review' : ' reviews'));
       b.addEventListener('click', () => { stars = stars === value ? 0 : value; shown = PAGE; render(); });
       return b;
     }) : []));

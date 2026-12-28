@@ -38,7 +38,7 @@
     <a href="index.html#follow">Follow</a>
   </nav>
 
-  <button class="nav__shift" id="modeToggle" aria-label="Shift perspective between Lucent and Umbra">
+  <button class="nav__shift" id="modeToggle" aria-label="Lucent Umbra: shift perspective">
     <span class="nav__shift-track">
       <span class="nav__shift-label nav__shift-label--lucent">LUCENT</span>
       <span class="nav__shift-label nav__shift-label--umbra">UMBRA</span>
@@ -48,7 +48,7 @@
 </header>
 
 
-<p class="test-banner" id="testBanner" hidden>Test version. Stock and price are placeholders, and no payment is taken.</p>
+<aside class="test-banner" aria-label="Test version" id="testBanner" hidden>Test version. Stock and price are placeholders, and no payment is taken.</aside>
 
 <main>
 
@@ -127,7 +127,10 @@
 <!-- ============ TRAY — follows along until the checkout is on screen ============ -->
 <div class="tray" id="tray" hidden>
   <div class="tray__slots" id="slots" aria-hidden="true"></div>
-  <p class="tray__status" id="status" role="status"></p>
+  <div class="tray__text" role="status">
+    <p class="tray__status" id="status"></p>
+    <p class="tray__mix" id="mix"></p>
+  </div>
   <a class="tray__go" id="trayGo" href="#order">Review set</a>
 </div>
 
@@ -144,7 +147,7 @@
     </div>
 
     <div class="footer__col">
-      <h4 class="mono">Explore</h4>
+      <h4 class="mono" role="heading" aria-level="2">Explore</h4>
       <a href="index.html#umbra">Umbra Reserve</a>
       <a href="index.html#lucent">Lucent Reserve</a>
       <a href="story.html">The Story</a>
@@ -153,12 +156,12 @@
     </div>
 
     <div class="footer__col">
-      <h4 class="mono">Contact</h4>
+      <h4 class="mono" role="heading" aria-level="2">Contact</h4>
       <a href="https://www.instagram.com/parallaxparfums/" target="_blank" rel="noopener noreferrer">Instagram · @parallaxparfums</a>
     </div>
 
     <div class="footer__col">
-      <h4 class="mono">Coordinates</h4>
+      <h4 class="mono" role="heading" aria-level="2">Coordinates</h4>
       <p class="mono footer__coords">37.3541° N<br/>121.9552° W<br/>Santa Clara, CA</p>
     </div>
   </div>

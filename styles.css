@@ -159,7 +159,7 @@ em, .display em {
 .nav__shift-label--lucent { color: var(--bg); }
 .nav__shift-label--umbra { color: var(--ink-soft); }
 [data-mode="umbra"] .nav__shift-label--lucent { color: var(--ink-soft); }
-[data-mode="umbra"] .nav__shift-label--umbra { color: var(--ink); }
+[data-mode="umbra"] .nav__shift-label--umbra { color: var(--bg); }
 
 .nav__shift-thumb {
   position: absolute;

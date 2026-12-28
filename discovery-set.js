@@ -93,10 +93,13 @@
     }
 
     $('slots').replaceChildren(...Array.from({ length: store.setSize }, (_, i) => {
+      const slot = document.createElement('span');
       const vial = vialTemplate.cloneNode(true);
       const scent = store.scents.find((s) => s.id === picks[i]);
-      if (scent) vial.classList.add('is-full', 'vial--' + scent.reserve);
-      return vial;
+      slot.className = 'slot' + (scent ? ' slot--' + scent.reserve : '');
+      if (scent) vial.classList.add('is-full');
+      slot.append(vial);
+      return slot;
     }));
 
     $('orderList').replaceChildren(...picks.map((id) => {
@@ -118,6 +121,9 @@
 
     $('status').textContent = notice ||
       (left === store.setSize ? 'Choose six scents' : left ? `Choose ${left} more` : "That's your six");
+    $('mix').textContent = [['umbra', 'Umbra'], ['lucent', 'Lucent']]
+      .map(([reserve, label]) => [picks.filter((id) => store.scents.find((s) => s.id === id).reserve === reserve).length, label])
+      .filter(([n]) => n).map(([n, label]) => `${n} ${label}`).join(', ');
     $('trayGo').hidden = left > 0;
     $('pay').disabled = left > 0 || paying;
   }
