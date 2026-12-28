@@ -12,6 +12,7 @@ A static, single-page brochure site for Parallax Parfums, a niche fragrance hous
 | `story.css` | Page-specific styling for `story.html`. Layered on top of `styles.css`. |
 | `script.js` | Mode toggle (with `localStorage` persistence), parallax scroll, scroll-triggered reveals, faux-coordinate readout. Shared by both pages. |
 | `discovery-set.html` / `.css` / `.js` | Discovery set page: choose six scents, then pay on Square. Not linked or indexed yet. |
+| `reviews.html`, `review.html`, `studio.html` | Public reviews, the form to write one, and the owner's private view. Each has a matching script; `reviews.css` styles all three. |
 | `discovery-set-thanks.html` | Where customers land after paying. |
 | `worker/` | The store API (stock, checkout, paid-order checks). Runs on Cloudflare Workers. |
 | `wrangler.jsonc`, `.assetsignore` | Cloudflare hosting config, and the files it must not publish. |
@@ -59,15 +60,19 @@ Customers choose six different 2 mL vials. Square holds the stock and takes the 
 | `SQUARE_ACCESS_TOKEN` | Secret, from the Square developer dashboard |
 | `SQUARE_LOCATION_ID` | The Square location that holds the vials |
 | `SQUARE_WEBHOOK_KEY` | Secret. Signs `payment.updated` notifications sent to `/api/square-webhook` |
+| `REVIEW_SECRET` | Secret, any long random text. Set once and never change it, or past buyers can't be matched |
+| `STUDIO_KEY` | Secret. The passphrase for `/studio` |
 | `CA_TAX_PERCENT` | Optional, e.g. `9.75`. Adds sales tax to California orders |
 
 If anything is missing or misspelled, the page says the set isn't available and takes no orders.
 
-**Still to confirm in Square's sandbox**, since so far it has only run against a stand-in: the $0 vial lines are accepted and lower stock, the ship-to address comes back as a two-letter state, and the HOLD note can be written to a paid order.
+**Still to confirm in Square's sandbox**, since so far it has only run against a stand-in: the $0 vial lines are accepted and lower stock, the ship-to address comes back as a two-letter state, the HOLD note can be written to a paid order, and Square sends the buyer's email and receipt number with each payment.
+
+**Reviews.** Only paid buyers can leave one. When Square reports a paid set, the Worker saves the receipt number, the six scents and a scrambled form of the email (never the email itself). The form at `/review` needs a matching email and receipt, allows only the scents in that order, once each, and opens 3 days after payment. New reviews show straight away. In `/studio` the owner sees demand by scent and can hide a review for abuse, personal information, spam or being off topic, never for a low rating. The rules are in `worker/reviews.js`; the data is in Cloudflare D1 (`DB` in `wrangler.jsonc`), whose tables are created on first use. The sample reviews in `worker/demo-reviews.js` appear only in `demo` mode.
 
 **Run it:** `npx wrangler dev` &nbsp; **Test it:** `node --test worker/test/*.test.js`
 
-**At launch:** remove the `noindex` line from `discovery-set.html`, add the page to `sitemap.xml` and the nav, and update the "There is no shipping" wording on the homepage and the "exclusively in person" wording on the Story page. GitHub Pages can't run the store API and doesn't allow online stores, so the domain must point to Cloudflare first.
+**At launch:** remove the `noindex` line from `discovery-set.html` and `reviews.html` (keep it on `review.html` and `studio.html`), add both pages to `sitemap.xml` and the nav, and update the "There is no shipping" wording on the homepage and the "exclusively in person" wording on the Story page. Put a card in each box with a QR code to `parallaxparfums.com/review`. GitHub Pages can't run the store API and doesn't allow online stores, so the domain must point to Cloudflare first.
 
 ## Migration path to Shopify (Catalogue Mode)
 

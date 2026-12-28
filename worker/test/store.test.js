@@ -122,7 +122,7 @@ async function notify(body, key = 'k') {
 }
 const paid = JSON.stringify({ data: { object: { payment: { status: 'COMPLETED', order_id: 'O1' } } } });
 const paidOrder = (region, tag = 'discovery-set') => ({
-  id: 'O1', location_id: 'L1', version: 3, metadata: { store: tag, ship_state: 'CA' },
+  id: 'O1', location_id: 'L1', version: 3, metadata: { store: tag, ship_state: 'CA', scents: SIX.join(',') },
   line_items: [{ catalog_object_id: 'V-rose-hive', name: 'Rose Hive' }],
   fulfillments: [{ uid: 'F1', type: 'SHIPMENT', shipment_details: { recipient: { address: { country: 'US', administrative_district_level_1: region } } } }],
 });

@@ -1,5 +1,7 @@
 /* Demo mode: made-up stock and price, no Square, no money.
    Stock lives in memory and resets whenever the Worker restarts. */
+import { demoDb } from './demo-reviews.js';
+
 export const DEMO_PRICE = 3800;
 
 const stock = {
@@ -18,6 +20,7 @@ export const demoStore = {
   },
   async checkout({ picks, origin }) {
     picks.forEach((id) => { stock[id] -= 1; });
+    await demoDb.saveOrder({ orderId: crypto.randomUUID(), scents: picks });
     return origin + '/discovery-set-thanks.html?test=1';
   },
 };

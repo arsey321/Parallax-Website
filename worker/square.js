@@ -91,7 +91,7 @@ export function squareStore(env) {
             base_price_money: { amount: 0, currency: 'USD' },
           })),
         ],
-        metadata: { store: ORDER_TAG, ship_state: state },
+        metadata: { store: ORDER_TAG, ship_state: state, scents: picks.join(',') },
       };
       if (state === 'CA' && env.CA_TAX_PERCENT) {
         order.taxes = [{ uid: 'ca-tax', name: 'California sales tax', percentage: env.CA_TAX_PERCENT, scope: 'ORDER' }];
@@ -117,15 +117,17 @@ export function squareStore(env) {
     },
 
     /* After payment: put a HOLD note on the shipment if the address is outside
-       the lower 48, or if two people bought the last vial at the same moment. */
+       the lower 48, or if two people bought the last vial at the same moment.
+       Returns null for orders that didn't come from this page. */
     async reviewPaidOrder(orderId) {
       const { order } = await call('GET', '/v2/orders/' + encodeURIComponent(orderId));
-      if (!order || (order.metadata || {}).store !== ORDER_TAG) return [];
+      if (!order || (order.metadata || {}).store !== ORDER_TAG) return null;
 
       const problems = [];
       const shipment = (order.fulfillments || []).find((f) => f.type === 'SHIPMENT');
       const details = (shipment && shipment.shipment_details) || {};
-      const address = (details.recipient || {}).address || {};
+      const recipient = details.recipient || {};
+      const address = recipient.address || {};
       const region = (address.administrative_district_level_1 || '').trim().toUpperCase();
       if ((address.country || 'US') !== 'US' || !STATES[region]) {
         problems.push(`ship-to "${region || 'unknown'}" is outside the lower 48`);
@@ -150,7 +152,7 @@ export function squareStore(env) {
           },
         });
       }
-      return problems;
+      return { problems, scents: (order.metadata.scents || '').split(',').filter(Boolean), email: recipient.email_address };
     },
   };
 }

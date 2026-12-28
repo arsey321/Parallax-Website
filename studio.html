@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en" data-mode="lucent">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1.0" />
+<title>Studio — Parallax Parfums</title>
+<meta name="description" content="Owner view." />
+<!-- Not public yet. At launch: remove this line, add the page to sitemap.xml and link it from the nav. -->
+<meta name="robots" content="noindex" />
+
+<meta name="theme-color" content="#f4f1ea" media="(prefers-color-scheme: light)" />
+<meta name="theme-color" content="#0d0a08" media="(prefers-color-scheme: dark)" />
+
+<link rel="icon" type="image/svg+xml" href="favicon.svg" />
+<link rel="apple-touch-icon" href="apple-touch-icon.png" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Manrope:wght@200;300;400;500;600&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet" />
+
+<link rel="stylesheet" href="styles.css" />
+<link rel="stylesheet" href="discovery-set.css" />
+<link rel="stylesheet" href="reviews.css" />
+</head>
+<body class="set-page">
+
+<!-- ============ NAV ============ -->
+<header class="nav" id="nav">
+  <a href="index.html#home" class="nav__brand" aria-label="Parallax Parfums home">
+    <span class="nav__logo" aria-hidden="true"></span>
+    <span class="nav__wordmark">Parallax</span>
+  </a>
+
+  <nav class="nav__links" aria-label="Primary">
+    <a href="index.html#collections">Collections</a>
+    <a href="story.html">The Story</a>
+    <a href="field-guide.html">Field Guide</a>
+    <a href="index.html#events">Where to Find Us</a>
+    <a href="index.html#follow">Follow</a>
+  </nav>
+
+  <button class="nav__shift" id="modeToggle" aria-label="Shift perspective between Lucent and Umbra">
+    <span class="nav__shift-track">
+      <span class="nav__shift-label nav__shift-label--lucent">LUCENT</span>
+      <span class="nav__shift-label nav__shift-label--umbra">UMBRA</span>
+      <span class="nav__shift-thumb" aria-hidden="true"></span>
+    </span>
+  </button>
+</header>
+
+
+<p class="test-banner" id="testBanner" hidden>Test version. Every order and review here is a made-up sample.</p>
+
+<main>
+<section class="set-hero st">
+  <form id="keyForm" class="rf__find" hidden>
+    <h1 class="display set-hero__title">Studio</h1>
+    <label for="key">Passphrase</label>
+    <input id="key" type="password" autocomplete="current-password" />
+    <p class="order__error" id="keyError" role="alert"></p>
+    <button class="button" type="submit">Open</button>
+  </form>
+
+  <div id="studio" hidden>
+    <h1 class="display st__title" id="finding"></h1>
+    <p class="set-hero__lede" id="basis"></p>
+
+    <div class="st__bar">
+      <label>Rank by
+        <select id="rank">
+          <option value="yes">Would buy a 30 mL</option>
+          <option value="count">Most reviewed</option>
+          <option value="chosen">Chosen in most sets</option>
+          <option value="average">Highest rated</option>
+        </select>
+      </label>
+      <p class="st__key" aria-hidden="true"><i class="is-yes"></i>Yes <i class="is-maybe"></i>Maybe <i class="is-no"></i>No</p>
+    </div>
+    <table class="st__table">
+      <thead><tr><th scope="col">Scent</th><th scope="col">Would buy a 30 mL</th><th scope="col">Reviews</th><th scope="col">Rating</th><th scope="col">Sets</th></tr></thead>
+      <tbody id="demand"></tbody>
+    </table>
+    <p class="order__help">"Sets" is how many discovery sets included the scent. A scent in more sets has more chances to get a yes, so compare the share of yes answers too. Longer bars mean more reviews.</p>
+
+    <h2 class="display st__h2">All reviews</h2>
+    <p class="order__help">You can hide a review only for one of the listed reasons. A low rating isn't one: the reviews page promises that, and hiding criticism can break federal rules on reviews.</p>
+    <div id="moderate"></div>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="footer__grid">
+    <div class="footer__col">
+      <span class="footer__logo" aria-hidden="true"></span>
+      <p class="footer__tag">
+        A bespoke fragrance house.<br/>
+        Composed in Santa Clara, California.
+      </p>
+    </div>
+
+    <div class="footer__col">
+      <h4 class="mono">Explore</h4>
+      <a href="index.html#umbra">Umbra Reserve</a>
+      <a href="index.html#lucent">Lucent Reserve</a>
+      <a href="story.html">The Story</a>
+      <a href="field-guide.html">Field Guide</a>
+      <a href="index.html#events">Events</a>
+    </div>
+
+    <div class="footer__col">
+      <h4 class="mono">Contact</h4>
+      <a href="https://www.instagram.com/parallaxparfums/" target="_blank" rel="noopener noreferrer">Instagram · @parallaxparfums</a>
+    </div>
+
+    <div class="footer__col">
+      <h4 class="mono">Coordinates</h4>
+      <p class="mono footer__coords">37.3541° N<br/>121.9552° W<br/>Santa Clara, CA</p>
+    </div>
+  </div>
+
+  <div class="footer__base">
+    <span class="mono">© 2026 Parallax Parfums · All rights reserved.</span>
+    <span class="mono">FRG.24 · v1.0</span>
+  </div>
+</footer>
+
+<script src="script.js" defer></script>
+<script src="studio.js" defer></script>
+</body>
+</html>

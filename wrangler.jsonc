@@ -4,6 +4,8 @@
   "main": "worker/index.js",
   "compatibility_date": "2026-12-01",
   "assets": { "directory": ".", "run_worker_first": ["/api/*"] },
+  // Reviews and which receipts can leave them. Tables are created on first use.
+  "d1_databases": [{ "binding": "DB", "database_name": "parallax-store" }],
   // demo = made-up stock and price, takes no money. See README, "Discovery set store".
   "vars": { "STORE_MODE": "demo" }
 }

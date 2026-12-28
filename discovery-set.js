@@ -62,6 +62,10 @@
       tile.querySelector('.tile__name').textContent = s.name;
       tile.querySelector('.tile__feel').textContent = s.feel;
       tile.querySelector('.tile__heart').textContent = s.heart;
+      if (s.rating && s.rating.count) {
+        tile.querySelector('.tile__rating').textContent =
+          `${s.rating.average.toFixed(1)} out of 5 · ${s.rating.count} review${s.rating.count === 1 ? '' : 's'}`;
+      }
       $('grid').append(tile);
     }
     for (const [code, name] of Object.entries(store.states)) $('state').add(new Option(name, code));

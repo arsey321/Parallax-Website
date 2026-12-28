@@ -67,7 +67,8 @@
 }
 .tile__feel { font-size: 15px; color: var(--t-soft); }
 .tile__heart { font-size: 13px; color: var(--t-soft); }
-.tile__status:empty, .tile__heart:empty { display: none; }
+.tile__rating { font-size: 14px; font-weight: 500; }
+.tile__status:empty, .tile__heart:empty, .tile__rating:empty { display: none; }
 .tile__status { font-size: 14px; font-weight: 600; }
 .tile:has(:checked) { background: var(--t-on); }
 .tile:has(:focus-visible) { outline: 2px solid var(--t-liquid); outline-offset: -4px; }
