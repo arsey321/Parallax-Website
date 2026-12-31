@@ -77,9 +77,31 @@
       "qa": "sketches only, no scent names or props; one logo treatment (mark 96px at 56/60); copy 37px, kickers 28px; claims limited to bottle colours/caps, 30 mL cylinder and generic dark-and-cool storage"
     },
     "tue": {
-      "status": "in_progress",
+      "status": "done",
       "canva_design": "DAHfVGmuqaY (copy of DAHerEkb0PE)",
-      "canva_edit": "https://www.canva.com/d/Xgs1uv-a2KReNd5"
+      "canva_edit": "https://www.canva.com/d/Xgs1uv-a2KReNd5",
+      "files": [
+        "social/2027-01/p29-paying-for-v1-01.jpg",
+        "social/2027-01/p29-paying-for-v1-02.jpg",
+        "social/2027-01/p29-paying-for-v1-03.jpg",
+        "social/2027-01/p29-paying-for-v1-04.jpg",
+        "social/2027-01/p29-paying-for-v1-05.jpg",
+        "social/2027-01/p29-paying-for-v1-06.jpg",
+        "social/2027-01/story-tue-paying-for.jpg"
+      ],
+      "buffer_assets": [
+        "6b36c307ab26feef8bb2eedf",
+        "6b36c308ab26feef8bb2eee0",
+        "6b36c3094d8747557a1a9036",
+        "6b36c309ab26feef8bb2eee7",
+        "6b36c30a3334fdbea48caac9",
+        "6b36c30bd4a4df948b0714ca",
+        "6b36c30ca48f01aa3e241ff1"
+      ],
+      "feed_draft": "6b36c31b392b2fb2d35a008f",
+      "story_draft": "6b36c31b7dc5efb273e13979",
+      "credits": 0,
+      "notes": "Slides and caption from the Dec 28 growth-report entry (verbatim except slide 4 last line \"Ask.\" -> \"So ask.\" and \"Parfum, eau de parfum:\" lead-in, to avoid a one-word last line and say which names). Math re-checked: 120/100=1.20, 10 mL scent -> $12; 90/30=3.00, 7.5 mL -> $12; 0.1 mL/spray -> 300 and 1,000. Cover uses two chalk sketches (large/small) with no prices or names. Kept Save this (send-this box not ticked). No Parallax price or strength figure anywhere."
     },
     "wed": {
       "status": "todo"
