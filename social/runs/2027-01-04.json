@@ -1,0 +1,92 @@
+{
+  "scope": "week of 2027-01-04",
+  "status": "in_progress",
+  "plan_basis": "State doc has no table for this week. Its approved plan changes: Field Guide 09 'What are you paying for?' on Tue Jan 5 from the Dec 28 report entry; Saturday question as a carousel (3 weeks from Jan 2). Dec 29 boxes (send-this CTA; drop brand post) were not ticked, so FG09 keeps 'Save this' and a brand post stays. Patchouli Aurora intro NOT planned: Aurora's spec gates all label/pyramid copy on a blind cold read that is not logged (label doc marks Aurora draft for this reason) -> decision for Arsey. No reel: state doc names no approved reel and slot. Unattended; Arsey reviews drafts.",
+  "buffer_check": "2026-12-31 12:58 PT: no feed or story posts exist for Jan 4-10 PT. Vanilla intro (6b2ddc862b0a871074a67b27) is scheduled for Fri Jan 1 18:30, so it will have gone out before the Sat Jan 9 vanilla post.",
+  "label_doc_rev": 27,
+  "decisions": {
+    "reel": "none: no approved reel and slot in state doc",
+    "market_posts": "on hold",
+    "material_studies": "generic; never how we build ours",
+    "aurora": "intro held: blind cold read gate (decision for Arsey)"
+  },
+  "pending_decisions": [
+    "Patchouli Aurora intro: its spec holds all pyramid/positioning copy until the blind cold read is logged; also 'Blackcurrant' vs a one-word 'Bergamot' top is open in the label doc"
+  ],
+  "plan": [
+    {
+      "unit": "mon",
+      "what": "Brand-system: Two bottles, one shape (Umbra black glass vs Lucent frosted glass; sketches, no scent names)",
+      "when": "2027-01-04T18:30:00-08:00"
+    },
+    {
+      "unit": "tue",
+      "what": "Field guide 09: What are you paying for? (slides and caption from the Dec 28 growth-report entry; sketched large/small bottles, no names, no Parallax price)",
+      "when": "2027-01-05T18:30:00-08:00"
+    },
+    {
+      "unit": "wed",
+      "what": "Field guide 10: Trying several? (how to smell a few in a row: 3-4 at a time, coffee-bean myth, reset on your own skin; generic)",
+      "when": "2027-01-06T18:30:00-08:00"
+    },
+    {
+      "unit": "thu",
+      "what": "Five notes, ten bottles (product recap of the five introduced pairs with approved diptychs; note lines from label doc)",
+      "when": "2027-01-07T18:30:00-08:00"
+    },
+    {
+      "unit": "fri",
+      "what": "Field guide 11: Five words from our labels (labdanum, oakmoss, vetiver, tonka, iris; generic material glossary, no scent names)",
+      "when": "2027-01-08T18:30:00-08:00"
+    },
+    {
+      "unit": "sat",
+      "what": "Vanilla question carousel: Which vanilla first? (approved vanilla renders; Saturday carousel test, week 2 of 3)",
+      "when": "2027-01-09T10:00:00-08:00"
+    },
+    {
+      "unit": "sun",
+      "what": "Material study 05: rose (generic; ends on Rose Hive + Rose Spark hearts; bottle-free rose close-ups)",
+      "when": "2027-01-10T18:00:00-08:00"
+    }
+  ],
+  "units": {
+    "mon": {
+      "status": "todo"
+    },
+    "tue": {
+      "status": "todo"
+    },
+    "wed": {
+      "status": "todo"
+    },
+    "thu": {
+      "status": "todo"
+    },
+    "fri": {
+      "status": "todo"
+    },
+    "sat": {
+      "status": "todo"
+    },
+    "sun": {
+      "status": "todo"
+    }
+  },
+  "credits_spent": 0,
+  "next_file_number": 28,
+  "runs": [
+    {
+      "started": "2026-12-31T12:52:00-08:00",
+      "by": "scheduled task",
+      "units_planned": [
+        "mon",
+        "tue",
+        "wed",
+        "thu"
+      ]
+    }
+  ],
+  "alerted": false,
+  "report_sent": false
+}
