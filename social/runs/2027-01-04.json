@@ -104,9 +104,31 @@
       "notes": "Slides and caption from the Dec 28 growth-report entry (verbatim except slide 4 last line \"Ask.\" -> \"So ask.\" and \"Parfum, eau de parfum:\" lead-in, to avoid a one-word last line and say which names). Math re-checked: 120/100=1.20, 10 mL scent -> $12; 90/30=3.00, 7.5 mL -> $12; 0.1 mL/spray -> 300 and 1,000. Cover uses two chalk sketches (large/small) with no prices or names. Kept Save this (send-this box not ticked). No Parallax price or strength figure anywhere."
     },
     "wed": {
-      "status": "in_progress",
+      "status": "done",
       "canva_design": "DAHfVcVOd_Y (copy of DAHfVGmuqaY)",
-      "canva_edit": "https://www.canva.com/d/2K3Oz1nM4BQ_71N"
+      "canva_edit": "https://www.canva.com/d/2K3Oz1nM4BQ_71N",
+      "files": [
+        "social/2027-01/p30-one-or-a-few-v1-01.jpg",
+        "social/2027-01/p30-one-or-a-few-v1-02.jpg",
+        "social/2027-01/p30-one-or-a-few-v1-03.jpg",
+        "social/2027-01/p30-one-or-a-few-v1-04.jpg",
+        "social/2027-01/p30-one-or-a-few-v1-05.jpg",
+        "social/2027-01/p30-one-or-a-few-v1-06.jpg",
+        "social/2027-01/story-wed-one-or-a-few.jpg"
+      ],
+      "buffer_assets": [
+        "6b36c396ab26feef8bb2efe3",
+        "6b36c397ea387a25d39da912",
+        "6b36c3983334fdbea48cabc2",
+        "6b36c399ea387a25d39da915",
+        "6b36c39972f9a1108d0005b5",
+        "6b36c39a3334fdbea48cabc4",
+        "6b36c39b3334fdbea48cabc6"
+      ],
+      "feed_draft": "6b36c3a97dc5efb273e18042",
+      "story_draft": "6b36c3a9392b2fb2d35a4385",
+      "credits": 0,
+      "notes": "Generic, no scent named. Slide 5 claim hedged (\"you may notice it less\"); basis: long-term odour adaptation research (Dalton & Wysocki 1996, home exposure over weeks), stated as a possibility, not a promise."
     },
     "thu": {
       "status": "todo"
