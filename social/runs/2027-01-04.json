@@ -131,10 +131,34 @@
       "notes": "Generic, no scent named. Slide 5 claim hedged (\"you may notice it less\"); basis: long-term odour adaptation research (Dalton & Wysocki 1996, home exposure over weeks), stated as a possibility, not a promise."
     },
     "thu": {
-      "status": "in_progress",
+      "status": "done",
       "canva_design": "DAHfVSxT-z8 (copy of DAHesjt7eCM page 5)",
       "canva_edit": "https://www.canva.com/d/FizI06psN3DNFJI",
-      "plan_detail": "7 slides: sketch cover Five notes / five band slides (header band text + approved diptych below: Rose MAHdAibFI_o, Santal MAHdA79MmBs, Osmanthus MAHdHUD3r1U, Saffron MAHeBaZN3b4, Vanilla MAHesp2S3g8) / Wear both close. Note lines: Hive rose, honey | Spark pink pepper, rose | Eclipse sandalwood, labdanum | Solstice sandalwood, iris | Lacquer osmanthus, incense | Teahouse peach, osmanthus, tea | Saddle saffron, leather | Sheen bergamot, citrus zest, saffron | Smolder vanilla, tonka, smoked woods | Quartz vanilla, mineral"
+      "plan_detail": "7 slides: sketch cover Five notes / five band slides (header band text + approved diptych below: Rose MAHdAibFI_o, Santal MAHdA79MmBs, Osmanthus MAHdHUD3r1U, Saffron MAHeBaZN3b4, Vanilla MAHesp2S3g8) / Wear both close. Note lines: Hive rose, honey | Spark pink pepper, rose | Eclipse sandalwood, labdanum | Solstice sandalwood, iris | Lacquer osmanthus, incense | Teahouse peach, osmanthus, tea | Saddle saffron, leather | Sheen bergamot, citrus zest, saffron | Smolder vanilla, tonka, smoked woods | Quartz vanilla, mineral",
+      "files": [
+        "social/2027-01/p31-five-notes-v1-01.jpg",
+        "social/2027-01/p31-five-notes-v1-02.jpg",
+        "social/2027-01/p31-five-notes-v1-03.jpg",
+        "social/2027-01/p31-five-notes-v1-04.jpg",
+        "social/2027-01/p31-five-notes-v1-05.jpg",
+        "social/2027-01/p31-five-notes-v1-06.jpg",
+        "social/2027-01/p31-five-notes-v1-07.jpg",
+        "social/2027-01/story-thu-five-notes.jpg"
+      ],
+      "buffer_assets": [
+        "6b36c4a73334fdbea48cad7c",
+        "6b36c4a8a48f01aa3e242295",
+        "6b36c4a93334fdbea48cad81",
+        "6b36c4aaa48f01aa3e242299",
+        "6b36c4ab8396a525d2abcce2",
+        "6b36c4ac4d8747557a1a92db",
+        "6b36c4ad3334fdbea48cad8a",
+        "6b36c4ae4d8747557a1a92dd"
+      ],
+      "feed_draft": "6b36c4c02d966fc1e367021b",
+      "story_draft": "6b36c4c05871fb99d5143aed",
+      "credits": 0,
+      "qa": "Props checked against each slide note line: Rose (rose petals/roses, honeycomb | pink rose) / Santal (sandalwood shavings, labdanum resin | sandalwood shavings, iris) / Osmanthus (osmanthus, incense resin | osmanthus, peach, tea) / Saffron (saffron, leather surface | saffron, lime half + lemon zest = citrus zest) / Vanilla (pods, tonka | pod, quartz crystal = mineral). Only main note repeats within each pair. Diptychs reused unchanged (saffron and vanilla renders were listed as awaiting approval but their intros are already scheduled/sent). Header band covers the top 210 px of each diptych (clear wall), caps start below y 300."
     },
     "fri": {
       "status": "todo"
@@ -147,7 +171,7 @@
     }
   },
   "credits_spent": 0,
-  "next_file_number": 28,
+  "next_file_number": 32,
   "runs": [
     {
       "started": "2026-12-31T12:52:00-08:00",
@@ -157,7 +181,16 @@
         "tue",
         "wed",
         "thu"
-      ]
+      ],
+      "units_done": [
+        "mon",
+        "tue",
+        "wed",
+        "thu"
+      ],
+      "ended": "2026-12-31T13:11:00-08:00",
+      "stopped_because": "per-run cap (4 units)",
+      "credits": 0
     }
   ],
   "alerted": false,
