@@ -52,9 +52,29 @@
   ],
   "units": {
     "mon": {
-      "status": "in_progress",
+      "status": "done",
       "canva_design": "DAHfVOzM_lg (copy of DAHerIg-EY0)",
-      "canva_edit": "https://www.canva.com/d/cWXZkdkswzLmrWr"
+      "canva_edit": "https://www.canva.com/d/cWXZkdkswzLmrWr",
+      "files": [
+        "social/2027-01/p28-two-bottles-v1-01.jpg",
+        "social/2027-01/p28-two-bottles-v1-02.jpg",
+        "social/2027-01/p28-two-bottles-v1-03.jpg",
+        "social/2027-01/p28-two-bottles-v1-04.jpg",
+        "social/2027-01/p28-two-bottles-v1-05.jpg",
+        "social/2027-01/story-mon-two-bottles.jpg"
+      ],
+      "buffer_assets": [
+        "6b36c20d4d8747557a1a8e6a",
+        "6b36c20ea48f01aa3e241e36",
+        "6b36c20ed4a4df948b07130d",
+        "6b36c20fa48f01aa3e241e38",
+        "6b36c210a48f01aa3e241e3a",
+        "6b36c21072f9a1108d0002ff"
+      ],
+      "feed_draft": "6b36c2207dc5efb273e08ba4",
+      "story_draft": "6b36c22157624d7ef765b330",
+      "credits": 0,
+      "qa": "sketches only, no scent names or props; one logo treatment (mark 96px at 56/60); copy 37px, kickers 28px; claims limited to bottle colours/caps, 30 mL cylinder and generic dark-and-cool storage"
     },
     "tue": {
       "status": "todo"
