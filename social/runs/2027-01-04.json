@@ -26,7 +26,7 @@
     },
     {
       "unit": "wed",
-      "what": "Field guide 10: Trying several? (how to smell a few in a row: 3-4 at a time, coffee-bean myth, reset on your own skin; generic)",
+      "what": "Field guide 10: One scent or a few? (signature vs wardrobe; generic, no scent named). Changed from 'Trying several?' because FG07 already covered the coffee-bean myth and FG05 covered application",
       "when": "2027-01-06T18:30:00-08:00"
     },
     {
@@ -104,7 +104,9 @@
       "notes": "Slides and caption from the Dec 28 growth-report entry (verbatim except slide 4 last line \"Ask.\" -> \"So ask.\" and \"Parfum, eau de parfum:\" lead-in, to avoid a one-word last line and say which names). Math re-checked: 120/100=1.20, 10 mL scent -> $12; 90/30=3.00, 7.5 mL -> $12; 0.1 mL/spray -> 300 and 1,000. Cover uses two chalk sketches (large/small) with no prices or names. Kept Save this (send-this box not ticked). No Parallax price or strength figure anywhere."
     },
     "wed": {
-      "status": "todo"
+      "status": "in_progress",
+      "canva_design": "DAHfVcVOd_Y (copy of DAHfVGmuqaY)",
+      "canva_edit": "https://www.canva.com/d/2K3Oz1nM4BQ_71N"
     },
     "thu": {
       "status": "todo"
