@@ -1,6 +1,6 @@
 {
   "scope": "week of 2027-01-04",
-  "status": "in_progress",
+  "status": "complete",
   "plan_basis": "State doc has no table for this week. Its approved plan changes: Field Guide 09 'What are you paying for?' on Tue Jan 5 from the Dec 28 report entry; Saturday question as a carousel (3 weeks from Jan 2). Dec 29 boxes (send-this CTA; drop brand post) were not ticked, so FG09 keeps 'Save this' and a brand post stays. Patchouli Aurora intro NOT planned: Aurora's spec gates all label/pyramid copy on a blind cold read that is not logged (label doc marks Aurora draft for this reason) -> decision for Arsey. No reel: state doc names no approved reel and slot. Unattended; Arsey reviews drafts.",
   "buffer_check": "2026-12-31 12:58 PT: no feed or story posts exist for Jan 4-10 PT. Vanilla intro (6b2ddc862b0a871074a67b27) is scheduled for Fri Jan 1 18:30, so it will have gone out before the Sat Jan 9 vanilla post.",
   "label_doc_rev": 27,
@@ -213,7 +213,7 @@
       "qa": "Props vs slide text: Smolder slide names vanilla, incense, tonka (pods, tonka beans, incense resin visible); Quartz slide names vanilla, iris, mineral (pod, iris flower, quartz crystal); cover names no notes, caption names vanilla, tonka, mineral (cover shows pods, tonka beans, quartz). Only vanilla repeats across the pair. Note words checked against label doc rev 27 (Smolder: Ginger, Bergamot / Vanilla, Incense, Tonka / Smoked Woods, Suede; Quartz: Frosted Bergamot / Vanilla, Iris / Mineral, White Musk). Body 34 px, kickers 28 px; one logo treatment."
     },
     "sun": {
-      "status": "in_progress",
+      "status": "done",
       "canva_design": "DAHfWhWyFII (copy of DAHes38CZfc)",
       "canva_edit": "https://www.canva.com/d/n7adp7CCmq5uFBE",
       "generations": [
@@ -232,11 +232,37 @@
           "credits": 256
         }
       ],
-      "credits": 512
+      "credits": 512,
+      "files": [
+        "social/2027-01/p34-rose-study-v1-01.jpg",
+        "social/2027-01/p34-rose-study-v1-02.jpg",
+        "social/2027-01/p34-rose-study-v1-03.jpg",
+        "social/2027-01/p34-rose-study-v1-04.jpg",
+        "social/2027-01/p34-rose-study-v1-05.jpg",
+        "social/2027-01/story-sun-rose-study.jpg",
+        "social/2027-01/rose-petals-charred-wood.jpg",
+        "social/2027-01/rose-petals-limestone.jpg"
+      ],
+      "canva_assets": {
+        "rose-petals-charred-wood": "MAHfW_6Kit8",
+        "rose-petals-limestone": "MAHfW9GIBI0"
+      },
+      "buffer_assets": [
+        "6b3717648396a525d2ac42a5",
+        "6b3717653334fdbea48d23b3",
+        "6b3717668396a525d2ac42a7",
+        "6b3717676e8ec2f4b152e215",
+        "6b3717688396a525d2ac42ab",
+        "6b37176800d17fdba37e2b88"
+      ],
+      "feed_draft": "6b371777392b2fb2d37b2f52",
+      "story_draft": "6b3717771ce30ac4b7cf9c43",
+      "notes": "Generic rose study (no 'how we build ours', no molecule claims about our formulas). Images are two new bottle-free rose close-ups (gpt-image-2.5-sunburst, high, 4:5, 1K, 1 take each, 256 credits each; charge confirmed 512). Facts: R. damascena, Rosaceae, Bulgaria and Turkey main producers; dawn hand-picking; >=3 t petals per kg rose oil (commonly 3-5 t); steam distillation = rose oil/otto, solvent extraction = absolute; rose ketones (damascenones) trace but high-impact. Our take rows from label doc rev 27: Hive heart Rose · Honey · Violet, Spark heart Rose · Lavender · Sage.",
+      "qa": "Images show only roses and petals, named on every slide that carries them. Body 34-44 px (specimen table 26 px, same known exception as earlier studies). One logo treatment (ink mark on paper pages, white on black page 5)."
     }
   },
   "credits_spent": 512,
-  "next_file_number": 34,
+  "next_file_number": 35,
   "runs": [
     {
       "started": "2026-12-31T12:52:00-08:00",
@@ -267,13 +293,17 @@
       ],
       "units_done": [
         "fri",
-        "sat"
+        "sat",
+        "sun"
       ],
       "credits": 512,
-      "resume_check": "2026-12-31 18:55 PT: all 8 mon-thu drafts found in Buffer (draft status); fri-sun empty"
+      "resume_check": "2026-12-31 18:55 PT: all 8 mon-thu drafts found in Buffer (draft status); fri-sun empty",
+      "ended": "2026-12-31T19:04:00-08:00",
+      "stopped_because": "all units done"
     }
   ],
   "alerted": false,
   "report_sent": false,
-  "credits_balance_before": 37924
+  "credits_balance_before": 37924,
+  "credits_balance_after": 37412
 }
