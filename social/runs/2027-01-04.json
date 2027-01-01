@@ -189,16 +189,35 @@
       "qa": "Copy 40-45 px italic, kicker 28 px, titles 122-160 px light; one logo treatment (mark 96 at 56/60, white on dark, ink on paper); top-left remnants <= 6 levels above background; slide 6 body sits over a background-colour patch (intentional, committed with override)."
     },
     "sat": {
-      "status": "in_progress",
+      "status": "done",
       "canva_design": "DAHfWouDH6s (copy of DAHesjt7eCM pages 1,2,3,5)",
-      "canva_edit": "https://www.canva.com/d/MnNLw-HCLUJuyTm"
+      "canva_edit": "https://www.canva.com/d/MnNLw-HCLUJuyTm",
+      "files": [
+        "social/2027-01/p33-which-vanilla-v1-01.jpg",
+        "social/2027-01/p33-which-vanilla-v1-02.jpg",
+        "social/2027-01/p33-which-vanilla-v1-03.jpg",
+        "social/2027-01/p33-which-vanilla-v1-04.jpg",
+        "social/2027-01/story-sat-which-vanilla.jpg"
+      ],
+      "buffer_assets": [
+        "6b3716696e8ec2f4b152e0e2",
+        "6b37166a72f9a1108d007bbf",
+        "6b37166b00d17fdba37e2a3e",
+        "6b37166b6e8ec2f4b152e0e4",
+        "6b37166cab26feef8bb36531"
+      ],
+      "feed_draft": "6b3716794ded4d9c91ba940b",
+      "story_draft": "6b37167a1ce30ac4b7cf1d22",
+      "credits": 0,
+      "notes": "4-slide carousel (Saturday carousel test week 2 of 3): diptych cover 'Which vanilla first?' (title beside mark, left 178 top 52), A / After dark Smolder, B / By daylight Quartz, Wear both + A/B question. Vanilla renders reused unchanged (still listed as awaiting Arsey's approval in the state doc; the Jan 1 intro already uses them). Vanilla intro scheduled Fri Jan 1 18:30, before this post.",
+      "qa": "Props vs slide text: Smolder slide names vanilla, incense, tonka (pods, tonka beans, incense resin visible); Quartz slide names vanilla, iris, mineral (pod, iris flower, quartz crystal); cover names no notes, caption names vanilla, tonka, mineral (cover shows pods, tonka beans, quartz). Only vanilla repeats across the pair. Note words checked against label doc rev 27 (Smolder: Ginger, Bergamot / Vanilla, Incense, Tonka / Smoked Woods, Suede; Quartz: Frosted Bergamot / Vanilla, Iris / Mineral, White Musk). Body 34 px, kickers 28 px; one logo treatment."
     },
     "sun": {
       "status": "todo"
     }
   },
   "credits_spent": 0,
-  "next_file_number": 33,
+  "next_file_number": 34,
   "runs": [
     {
       "started": "2026-12-31T12:52:00-08:00",
@@ -228,7 +247,8 @@
         "sun"
       ],
       "units_done": [
-        "fri"
+        "fri",
+        "sat"
       ],
       "credits": 0,
       "resume_check": "2026-12-31 18:55 PT: all 8 mon-thu drafts found in Buffer (draft status); fri-sun empty"
