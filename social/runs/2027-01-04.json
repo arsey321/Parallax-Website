@@ -303,7 +303,8 @@
     }
   ],
   "alerted": false,
-  "report_sent": false,
+  "report_sent": true,
   "credits_balance_before": 37924,
-  "credits_balance_after": 37412
+  "credits_balance_after": 37412,
+  "state_doc_updated": "2026-12-31 19:08 PT: week 5 table and weekly-task status line"
 }
