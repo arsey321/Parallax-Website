@@ -161,9 +161,32 @@
       "qa": "Props checked against each slide note line: Rose (rose petals/roses, honeycomb | pink rose) / Santal (sandalwood shavings, labdanum resin | sandalwood shavings, iris) / Osmanthus (osmanthus, incense resin | osmanthus, peach, tea) / Saffron (saffron, leather surface | saffron, lime half + lemon zest = citrus zest) / Vanilla (pods, tonka | pod, quartz crystal = mineral). Only main note repeats within each pair. Diptychs reused unchanged (saffron and vanilla renders were listed as awaiting approval but their intros are already scheduled/sent). Header band covers the top 210 px of each diptych (clear wall), caps start below y 300."
     },
     "fri": {
-      "status": "in_progress",
+      "status": "done",
       "canva_design": "DAHfWgDn5Fg (copy of DAHfVcVOd_Y)",
-      "canva_edit": "https://www.canva.com/d/HFI-MHAaPgbwpHN"
+      "canva_edit": "https://www.canva.com/d/HFI-MHAaPgbwpHN",
+      "files": [
+        "social/2027-01/p32-five-words-v1-01.jpg",
+        "social/2027-01/p32-five-words-v1-02.jpg",
+        "social/2027-01/p32-five-words-v1-03.jpg",
+        "social/2027-01/p32-five-words-v1-04.jpg",
+        "social/2027-01/p32-five-words-v1-05.jpg",
+        "social/2027-01/p32-five-words-v1-06.jpg",
+        "social/2027-01/story-fri-five-words.jpg"
+      ],
+      "buffer_assets": [
+        "6b3715df8396a525d2ac40ad",
+        "6b3715e04d8747557a1b061f",
+        "6b3715e1ab26feef8bb3646b",
+        "6b3715e13334fdbea48d21bb",
+        "6b3715e28396a525d2ac40b1",
+        "6b3715e3ab26feef8bb3646f",
+        "6b3715e36e8ec2f4b152e031"
+      ],
+      "feed_draft": "6b3715f185d68a419cfc44ad",
+      "story_draft": "6b3715f25871fb99d53346b9",
+      "credits": 0,
+      "notes": "Generic glossary, no scent names, no props or bottles. All five words are on current labels (label doc rev 27): Labdanum (Eclipse, Saddle), Oakmoss (Spark, Lacquer, Saddle), Vetiver (Spark, Lacquer), Tonka (Smolder), Iris (Solstice, Lacquer, Teahouse, Quartz). Facts: Cistus/rockrose resin, goat-beard collection in Crete (Herodotus; Tournefort); oakmoss = Evernia prunastri lichen, chypre base (Coty Chypre 1917); vetiver roots, main origins Haiti/Java/India; tonka = Dipteryx odorata, coumarin first isolated from it in 1820 (Vogel); orris rhizomes aged before extraction, orris butter among the costliest raw materials. 'Leathery' avoided (Leather is Saddle's word). Kept Save this.",
+      "qa": "Copy 40-45 px italic, kicker 28 px, titles 122-160 px light; one logo treatment (mark 96 at 56/60, white on dark, ink on paper); top-left remnants <= 6 levels above background; slide 6 body sits over a background-colour patch (intentional, committed with override)."
     },
     "sat": {
       "status": "todo"
@@ -173,7 +196,7 @@
     }
   },
   "credits_spent": 0,
-  "next_file_number": 32,
+  "next_file_number": 33,
   "runs": [
     {
       "started": "2026-12-31T12:52:00-08:00",
@@ -202,7 +225,9 @@
         "sat",
         "sun"
       ],
-      "units_done": [],
+      "units_done": [
+        "fri"
+      ],
       "credits": 0,
       "resume_check": "2026-12-31 18:55 PT: all 8 mon-thu drafts found in Buffer (draft status); fri-sun empty"
     }
