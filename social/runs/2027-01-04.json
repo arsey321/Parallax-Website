@@ -161,7 +161,9 @@
       "qa": "Props checked against each slide note line: Rose (rose petals/roses, honeycomb | pink rose) / Santal (sandalwood shavings, labdanum resin | sandalwood shavings, iris) / Osmanthus (osmanthus, incense resin | osmanthus, peach, tea) / Saffron (saffron, leather surface | saffron, lime half + lemon zest = citrus zest) / Vanilla (pods, tonka | pod, quartz crystal = mineral). Only main note repeats within each pair. Diptychs reused unchanged (saffron and vanilla renders were listed as awaiting approval but their intros are already scheduled/sent). Header band covers the top 210 px of each diptych (clear wall), caps start below y 300."
     },
     "fri": {
-      "status": "todo"
+      "status": "in_progress",
+      "canva_design": "DAHfWgDn5Fg (copy of DAHfVcVOd_Y)",
+      "canva_edit": "https://www.canva.com/d/HFI-MHAaPgbwpHN"
     },
     "sat": {
       "status": "todo"
@@ -191,6 +193,18 @@
       "ended": "2026-12-31T13:11:00-08:00",
       "stopped_because": "per-run cap (4 units)",
       "credits": 0
+    },
+    {
+      "started": "2026-12-31T18:52:00-08:00",
+      "by": "scheduled task",
+      "units_planned": [
+        "fri",
+        "sat",
+        "sun"
+      ],
+      "units_done": [],
+      "credits": 0,
+      "resume_check": "2026-12-31 18:55 PT: all 8 mon-thu drafts found in Buffer (draft status); fri-sun empty"
     }
   ],
   "alerted": false,
