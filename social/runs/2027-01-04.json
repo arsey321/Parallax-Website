@@ -189,7 +189,9 @@
       "qa": "Copy 40-45 px italic, kicker 28 px, titles 122-160 px light; one logo treatment (mark 96 at 56/60, white on dark, ink on paper); top-left remnants <= 6 levels above background; slide 6 body sits over a background-colour patch (intentional, committed with override)."
     },
     "sat": {
-      "status": "todo"
+      "status": "in_progress",
+      "canva_design": "DAHfWouDH6s (copy of DAHesjt7eCM pages 1,2,3,5)",
+      "canva_edit": "https://www.canva.com/d/MnNLw-HCLUJuyTm"
     },
     "sun": {
       "status": "todo"
