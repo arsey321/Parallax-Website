@@ -215,10 +215,27 @@
     "sun": {
       "status": "in_progress",
       "canva_design": "DAHfWhWyFII (copy of DAHes38CZfc)",
-      "canva_edit": "https://www.canva.com/d/n7adp7CCmq5uFBE"
+      "canva_edit": "https://www.canva.com/d/n7adp7CCmq5uFBE",
+      "generations": [
+        {
+          "node": "1jGobHwuEhyCQkKdNKcW",
+          "session": "HGgoxb1kELsOBzSwUgeN",
+          "gen": "JNV9bzcMrxCbRrY1kJTC",
+          "what": "dark crimson roses on charred wood",
+          "credits": 256
+        },
+        {
+          "node": "OQGdxAEFJGVd7D6hjizH",
+          "session": "WB1KdWpI2cni6GsQcimW",
+          "gen": "9HCJipSVoYcp9rhYVb92",
+          "what": "pale pink roses on limestone",
+          "credits": 256
+        }
+      ],
+      "credits": 512
     }
   },
-  "credits_spent": 0,
+  "credits_spent": 512,
   "next_file_number": 34,
   "runs": [
     {
@@ -252,10 +269,11 @@
         "fri",
         "sat"
       ],
-      "credits": 0,
+      "credits": 512,
       "resume_check": "2026-12-31 18:55 PT: all 8 mon-thu drafts found in Buffer (draft status); fri-sun empty"
     }
   ],
   "alerted": false,
-  "report_sent": false
+  "report_sent": false,
+  "credits_balance_before": 37924
 }
